@@ -12,7 +12,7 @@ Events *not* to share
 - private informations from other organisations received under NDA
 - too generic information (such as clients infected by a common malware) it they
   are not doing anything else
-- OSINT information (make sure someone else did not already encode it)
+- OSINT information because it will have been encoded somewhere else
 
 Events to share
 ---------------

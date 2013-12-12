@@ -12,12 +12,13 @@ Events *not* to share
 - private informations from other organisations received under NDA
 - too generic information (such as clients infected by a common malware) it they
   are not doing anything else
+- OSINT information (make sure someone else did not already encode it)
 
 Events to share
 ---------------
 
 - everything as long as you find it in your consistuency
-- OSINT information (make sure someone else did not already encode it)
+- Security events (successful or not) happening in your infrastructure, if they are targeted 
 
 Most relevant attributes
 ------------------------

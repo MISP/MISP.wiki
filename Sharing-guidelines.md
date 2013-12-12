@@ -19,6 +19,7 @@ Events to share
 
 - everything as long as you find it in your consistuency
 - Security events (successful or not) happening in your infrastructure, if they are targeted 
+- OSINT information if it has not already been encoded
 
 Most relevant attributes
 ------------------------

@@ -8,3 +8,4 @@ https://www.enisa.europa.eu/activities/cert/support/information-sharing/detect-s
 1. [CSIRT Maturity Kit, A step-by-step guide towards enhancing CSIRT Maturity, a report by National Cyber Security Centre, The Netherlands](https://www.gccs2015.com/sites/default/files/documents/CSIRT%20Maturity%20Toolkit%2020150409.pdf)
 1. [MISP community hosted by CIRCL (Luxembourg's CERT)](https://www.circl.lu/services/misp-malware-information-sharing-platform/)
 1. [Belgian Defence using MISP mentioned in its Cybersecurity Strategy](https://ccdcoe.org/sites/default/files/strategy/Belgian%20Defence%20Cyber%20Security%20Strategy.pdf)
+1. [The Good, the Bad & the Ugly Information sharing experience - 2 years of challenges resumed in 15 minutes](http://www.nisha-network.eu/sites/default/files/circl-sharing-experience.pdf) - CIRCL NISHA Workshop in Zurich

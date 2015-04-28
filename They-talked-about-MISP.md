@@ -1,0 +1,10 @@
+1. [Ops-Trust, presentation by Paul Vixie at FIRST 2014](https://www.first.org/resources/papers/conference2014/first_2014_-_vixie-_paul_-_op_sec_trust.pdf)
+1. [NATO Communications and Information Agency using MISP](https://www.ncia.nato.int/Documents/Agency%20publications/Malware%20Information%20Sharing%20Platform%20%28MISP%29.pdf)
+1. [NATO Smart Defence Project to use MISP](http://www.nato.int/cps/en/natolive/news_105485.htm)
+1. [CERT-EU (EU Instutions coordinating CERT) using MISP](http://www.rsaconference.com/writable/presentations/file_upload/anf-f03a-information-exchange-on-targeted-incidents-in-practice_final.pdf)
+1. [MISP, one of the solutions recommended for improving threat data exchange amond CERT, report by ENISA](
+https://www.enisa.europa.eu/activities/cert/support/information-sharing/detect-share-protect-solutions-for-improving-threat-data-exchange-among-certs/at_download/fullReport)
+1. [MISP, one of the tools for exchange and processing of actionable information, report by ENISA](https://www.enisa.europa.eu/activities/cert/support/actionable-information/standards-and-tools-for-exchange-and-processing-of-actionable-information/at_download/fullReport)
+1. [CSIRT Maturity Kit, A step-by-step guide towards enhancing CSIRT Maturity, a report by National Cyber Security Centre, The Netherlands](https://www.gccs2015.com/sites/default/files/documents/CSIRT%20Maturity%20Toolkit%2020150409.pdf)
+1. [MISP community hosted by CIRCL (Luxembourg's CERT)](https://www.circl.lu/services/misp-malware-information-sharing-platform/)
+1. [Belgian Defence using MISP mentioned in its Cybersecurity Strategy](https://ccdcoe.org/sites/default/files/strategy/Belgian%20Defence%20Cyber%20Security%20Strategy.pdf)

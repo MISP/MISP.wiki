@@ -92,3 +92,7 @@ the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users
    Another way of doing it is by logging in your MISP instance with administrator rights, go in the menu *Administration*, sub-menu *Server Settings*, tab *Manage files*. 
 
    (Partially taken from http://www.vanimpe.eu/2015/05/31/getting-started-misp-malware-information-sharing-platform-threat-sharing-part-3/)
+
+6. All workers are starting correctly except _schdlr_ . How can I fix this?
+
+   This can happen if the FQDN of the server hosting the instance has changed. A way to fix this is to flush temporary data stored in redis. This can be done by logging in redis, for example when logging in with redis-cli, and issuing a flushall command.

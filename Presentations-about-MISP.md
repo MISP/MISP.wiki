@@ -12,3 +12,4 @@ https://www.enisa.europa.eu/activities/cert/support/information-sharing/detect-s
 1. [Malware Information Sharing Platform or How to Share Efficiently IOCs Within a Country](https://www.circl.lu/assets/files/CIRCL-MISP.pdf) - CIRCL July 29, 2013 - presentation for the private sector
 1. [#Honeynet2014 - Andrzej Dereszowski - MISP - NATOs' approach to cyber threat information exchange](http://www.yourepeat.com/watch/?v=UaTC6tcOB68)
 1. [Chapitre XI, Surveillance des systèmes d'informations (Chapter XI, Information systems monitoring) by Commission de surveillance du secteur financier du Luxembourg (Financial Sector Supervisory Commission Luxembourg)](http://www.cssf.lu/fileadmin/files/Publications/Rapports_annuels/Rapport_2014/RA2014_chap11.pdf). [Full report](http://www.cssf.lu/documentation/publications/rapports-annuels/news-cat/530/).
+1. [MISP presentation and installation instructions in Korean](http://hidka.tistory.com/346).

@@ -15,3 +15,6 @@ https://www.enisa.europa.eu/activities/cert/support/information-sharing/detect-s
 1. [MISP presentation and installation instructions in Korean](http://hidka.tistory.com/346).
 1.[Building instantly exploitable protection for yourself and your partners against targeted cyber threats using MISP by Andras Iklody (CIRCL) at FIRST 2015 Conference](https://www.first.org/conference/2015/program#pbuilding-instantly-exploitable-protection-for-yourself-and-your-partners-against-targeted-cyber-threats-using-misp).
 1. [MISP Le partage d’IOC malware sans tourner autour du pot by Christophe Vandeplas at the RMLL (Rencontres Mondiales du Logiciel Libre)](https://2015.rmll.info/misp-le-partage-d-ioc-malware-sans-tourner-autour-du-pot?lang=fr).
+1. [Attackers benefit from sharing information. How can you benefit, too? by Alexandre Dulaunoy (CIRCL) at ICTSpring](https://www.circl.lu/assets/files/ictspring2014-attackers-infosharing.pdf).
+1. [Sharing Threat Indicators and Security Ranking, an opportunity for the Internet Community by Alexandre Dulaunoy (CIRCL)](https://www.circl.lu/assets/files/InternetRanking.pdf).
+1. [New ZeroMQ functionality in MISP by Alexandre Dulaunoy (CIRCL)](https://www.circl.lu/assets/files/circl-misp-zmq.pdf).

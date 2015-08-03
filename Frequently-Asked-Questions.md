@@ -96,3 +96,7 @@ the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users
 6. All workers are starting correctly except _schdlr_ . How can I fix this?
 
    This can happen if the FQDN of the server hosting the instance has changed. A way to fix this is to flush temporary data stored in redis. This can be done by logging in redis, for example when logging in with redis-cli, and issuing a _*flushall*_ command.
+
+7. How can I import data directly from PDF reports?
+
+   You can use a generic script called IOC parser (https://github.com/armbues/ioc_parser) or use a script published by Palo Alto to convert IOC parser output to a MISP event (https://github.com/PaloAltoNetworks-BD/report_to_misp/).

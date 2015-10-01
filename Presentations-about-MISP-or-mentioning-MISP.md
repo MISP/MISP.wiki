@@ -18,3 +18,4 @@ https://www.enisa.europa.eu/activities/cert/support/information-sharing/detect-s
 1. [Attackers benefit from sharing information. How can you benefit, too? by Alexandre Dulaunoy (CIRCL) at ICTSpring](https://www.circl.lu/assets/files/ictspring2014-attackers-infosharing.pdf).
 1. [Sharing Threat Indicators and Security Ranking, an opportunity for the Internet Community by Alexandre Dulaunoy (CIRCL)](https://www.circl.lu/assets/files/InternetRanking.pdf).
 1. [New ZeroMQ functionality in MISP by Alexandre Dulaunoy (CIRCL)](https://www.circl.lu/assets/files/circl-misp-zmq.pdf).
+1. [Automated Defense - Using Threat Intelligence to Augment by Paul Poputa-Clean](http://www.sans.org/reading-room/whitepapers/threats/automated-defense-threat-intelligence-augment-35692)

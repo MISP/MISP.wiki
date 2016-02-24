@@ -1,3 +1,6 @@
+1. [ENISA 2016 Cyber-defense Exercise will use MISP](https://www.cis.aueb.gr/Publications/CEER-ENISA-2016%20Gritzalis%20Papageorgiou.pdf)
+1. [MISP mentioned in a VB2015 conference paper on Building a malware lab in the age of big data](http://community.hpe.com/hpeb/attachments/hpeb/off-by-on-software-security-blog/673/1/Svajcer-VB2015.pdf)
+1. [MISP mentioned in a master thesis Exchanging threat information between semi-honest parties by Anton Jongsma](http://www.ru.nl/publish/pages/769526/z_anton_jongsma_thesis-final.pdf)
 1. [Ops-Trust, presentation by Paul Vixie at FIRST 2014](https://www.first.org/resources/papers/conference2014/first_2014_-_vixie-_paul_-_op_sec_trust.pdf)
 1. [NATO Communications and Information Agency using MISP](https://www.ncia.nato.int/Documents/Agency%20publications/Malware%20Information%20Sharing%20Platform%20%28MISP%29.pdf)
 1. [NATO Smart Defence Project to use MISP](http://www.nato.int/cps/en/natolive/news_105485.htm)

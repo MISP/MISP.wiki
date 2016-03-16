@@ -1,3 +1,4 @@
+1. [Troopers 2016 - THE KINGS IN YOUR CASTLE - All the lame threats that own you but will never make you famous](https://www.troopers.de/events/troopers16/599_the_kings_in_your_castle_-_all_the_lame_threats_that_own_you_but_will_never_make_you_famous/)
 1. [ENISA 2016 Cyber-defense Exercise will use MISP](https://www.cis.aueb.gr/Publications/CEER-ENISA-2016%20Gritzalis%20Papageorgiou.pdf)
 1. [MISP mentioned in a VB2015 conference paper on Building a malware lab in the age of big data](http://community.hpe.com/hpeb/attachments/hpeb/off-by-on-software-security-blog/673/1/Svajcer-VB2015.pdf)
 1. [MISP mentioned in a master thesis Exchanging threat information between semi-honest parties by Anton Jongsma](http://www.ru.nl/publish/pages/769526/z_anton_jongsma_thesis-final.pdf)

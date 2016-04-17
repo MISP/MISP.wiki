@@ -14,3 +14,7 @@
 
  - Scoring of the attributes lifetime based on sighting and initial contributor value.
  - A list of default lifetime should be provided within MISP to help the user to start from scratch without to worry about to create it in the first place.
+
+## Statistical analysis of feeds and server
+
+ - Maybe something similar to https://github.com/mlsecproject/tiq-test "Dataviz and Statistical Analysis of Threat Intelligence Indicator feeds"

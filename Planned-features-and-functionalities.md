@@ -4,6 +4,20 @@
     - The import modules will be part of the https://github.com/MISP/misp-modules as specific type.
     - Design foreseen input via Base64 encoded strings, then processed within the MISP modules and sent back to MISP as attributes (like the expansion modules) or as a full-featured MISP event.
 
+~~~~
+{"attributes":[
+{
+"value": "",
+"type":"",
+"category":"",
+"comment": "",
+"to_ids":"",
+"data":""
+}
+if only a value is set, it's going to the free-text import.
+
+~~~~
+
  - default white-list (or warning-list) of network indicators
     - Many network indicators can be contributed but could include false-positive.
     - A warning-list of indicators can be built from Passive DNS and/or Alexa top site to inform a contributor about potential false-positive.

@@ -30,9 +30,10 @@ For the future misp-objects integration format will be:
 }
 ~~~~
 
- - default white-list (or warning-list) of network indicators
-    - Many network indicators can be contributed but could include false-positive.
-    - A warning-list of indicators can be built from Passive DNS and/or Alexa top site to inform a contributor about potential false-positive.
+# medium-term feature
+
+- misp-objects implementation - https://github.com/MISP/misp-objects
+
 
 # long-term feature (very early design phase)
 

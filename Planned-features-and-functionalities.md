@@ -13,9 +13,21 @@
 "comment": "",
 "to_ids":"",
 "data":""
-}
+}]}
+
 if only a value is set, it's going to the free-text import.
 
+For the future misp-objects integration format will be:
+
+{"attributes":[],
+"objects":[
+{
+  "name":"",
+  "_other_meta_fields_":"",
+  "attributes":[]
+}
+]
+}
 ~~~~
 
  - default white-list (or warning-list) of network indicators

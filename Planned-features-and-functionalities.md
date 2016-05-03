@@ -33,6 +33,7 @@ For the future misp-objects integration format will be:
 # medium-term feature
 
 - misp-objects implementation - https://github.com/MISP/misp-objects
+- tagging at attribute level
 
 
 # long-term feature (very early design phase)

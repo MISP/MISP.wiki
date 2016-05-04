@@ -42,6 +42,7 @@ For the future misp-objects integration format will be:
 
  - Scoring of the attributes lifetime based on sighting and initial contributor value.
  - A list of default lifetime should be provided within MISP to help the user to start from scratch without to worry about to create it in the first place.
+ - Scoring contributors? local only? distributed scoring?
 
 ## Statistical analysis of feeds and server
 

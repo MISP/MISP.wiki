@@ -39,3 +39,8 @@ the following location - to add - to track the tasks and work during the Hackath
 
 #### misp-workbench - data-processing - ssdc
 
+* integration in environment
+* documentation
+* usecases
+* provide redis export from MISP
+* deciding on how to handle the samples

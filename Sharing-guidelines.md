@@ -1,9 +1,30 @@
-The most important thing to know is that there are no fixed guidelines in term
-of information sharing: as the threats evolve all the time, the response has to
-do the same.
-An event or attribute can be useless in one case and key in an other, or become
-key later on.
+# Information sharing practises
 
+Information sharing is an evolving matter where there is *no fixed guidelines*.
+Attacks, actors and threats evolve over time which require a continuous
+evolution in the response which includes information and threat sharing actions.
+
+An event or attribute can be useless in one case and key in an other, or even
+become useful later on. When gathering information to share, original information and
+reference should be kept to ensure future correlation or usage. MISP can hide partially
+the information (ref to add for new misp internal taxonomy) if not directly required.
+
+## What's not to share
+
+### MUST NOT
+
+- Copyrighted materials where (re)distribution is not allowed.
+
+If you have setup a set of MISP within the organization, the restriction might be not applicable as
+you stay within the same organizaton. The owner of the information should review the
+license agreement to ensure that the distribution policies are compatible.
+
+- Personal identifiable information or private information which are out of the scope from the sharing practices.
+
+Privacy and its legal regulation is a complex topic. We highly recommend
+to define an [information exchange policy](ref to IEP taxonomy) to ensure
+an appropriate balance between the benefit of information sharing and your legal
+practices.
 
 Events *not* to share
 ---------------------

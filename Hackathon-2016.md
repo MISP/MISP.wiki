@@ -6,8 +6,18 @@ software in order to improve it and make an even better tool.
 
 ## Practical details
 
-The hackathon will take place the 4th August 2016 from 10:00 until 18:00. An etherpad is available at
-the following location - to add - to track the tasks and work during the Hackathon.
+The hackathon will take place the 4th August 2016 from 10:00 until 18:00. An Etherpad will be available during the event to track the tasks and work during the Hackathon.
+
+### If you physically come at the hackathon
+
+If you are physically present [please register](https://www.eventbrite.com/e/misp-hackathon-tickets-25734461467).
+
+For more [practical details about the location](https://www.hackerspace.lu/address/).
+
+### If you are remotely participating to the hackathon
+
+If you are remotely participating to the hackathon, you won't need to register. You can join us on the Etherpad
+session available during the event to track down the tasks, works and open ideas.
 
 ### Hackathon topics
 
@@ -31,6 +41,11 @@ the following location - to add - to track the tasks and work during the Hackath
 
 #### misp-modules
 
+* Expand existing modules.
+* LDAP modules expansion.
+* Improve documentation.
+* Extend misp-modules services with authentication to provide remotely accessible services to other MISPs.
+
 #### misp-book and documentation
 
 * Fix the misp-book for version 2.4 including screen-shots.
@@ -39,8 +54,8 @@ the following location - to add - to track the tasks and work during the Hackath
 
 #### misp-workbench - data-processing - ssdc
 
-* integration in environment
-* documentation
-* usecases
-* provide redis export from MISP
-* deciding on how to handle the samples
+* Integration in environment
+* Documentation
+* Use-cases
+* Provide redis export from MISP
+* Deciding on how to handle the samples

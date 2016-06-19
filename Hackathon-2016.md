@@ -39,6 +39,11 @@ session available during the event to track down the tasks, works and open ideas
 ](https://github.com/MISP/misp-galaxy/blob/master/elements/threat-actor-tools.json)
 * Review the current STIX vocabulary in use in misp-galaxy. Any missing? 
 
+### misp-objects
+
+* Add more [misp-objects](https://github.com/MISP/misp-objects).
+* Review current MISP objects versus the use-cases in CyBOX objects.
+ 
 #### misp-modules
 
 * Expand existing modules.
@@ -49,6 +54,7 @@ session available during the event to track down the tasks, works and open ideas
 #### misp-book and documentation
 
 * Fix the misp-book for version 2.4 including screen-shots.
+* Including a specific section about the MISP JSON format.
 
 #### PyMISP
 

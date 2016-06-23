@@ -7,3 +7,6 @@
 * MISP ansible role - https://github.com/juju4/ansible-MISP/
 * AutoMISP - https://github.com/da667/AutoMISP - Ubuntu 16.04
 
+# Virtual machine
+
+* VirtualBox images used for the MISP training at CIRCL - https://www.circl.lu/services/misp-training-materials/#misp-virtual-machine

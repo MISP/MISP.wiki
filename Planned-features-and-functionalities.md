@@ -1,3 +1,14 @@
+# List of planned features
+
+* Modular import/export 
+* Custom tagging and value ($text)
+* Tagging at attributes level
+* Setting, filter, modify tags at pull and/or push level
+* User-defined configuration for filters, group of tags or limited categories
+* Searching within tags
+* Stress-test and benchmarking of MISP and MISP API
+
+
 # Ongoing features (in alpha and coding phase)
 
  - Import modules (just like the expansion modules) to import other format into MISP (e.g. Cuckoo reports, FireEye export,...)

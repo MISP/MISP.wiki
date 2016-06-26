@@ -9,6 +9,13 @@ become useful later on. When gathering information to share, original informatio
 reference should be kept to ensure future correlation or usage. MISP can hide partially
 the information (ref to add for new misp internal taxonomy) if not directly required.
 
+## Sharing inside and/or outside your organization?
+
+Sharing outside your organization usually implies that you have a certain level of responsibilities
+concerning the information shared. Within your organization, other responsibilities might be
+applicable (e.g. applicable data processing laws). As MISP supports a flexible sharing model where you can share within your organization only, with other organizations or using a mixed model. The below check-list is to
+ensure a consistent approach within each organization and especially when they expect to share at a more larger scale. The decision of sharing is usually a specific policy within an organization. The four models of sharing included in MISP supports different the whole set of sharing models but the model can be safely extended with the MISP sharing groups.
+
 ## What's not to share
 
 ### MUST NOT

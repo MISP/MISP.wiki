@@ -2,6 +2,9 @@
 
 * Modular import/export 
 * Custom tagging and value ($text)
+* Actionable tagging having an effect on MISP directly (UI, API, correlation) - https://github.com/MISP/misp-taxonomies/blob/master/misp/machinetag.json 
+ ** Hide from UI or API - Interesting "future" attributes
+ ** Add contributor PGP key - (distribute encrypted contact point - misp:contributor)
 * Tagging at attributes level
 * Setting, filter, modify tags at pull and/or push level
 * User-defined configuration for filters, group of tags or limited categories

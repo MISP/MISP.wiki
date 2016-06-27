@@ -1,4 +1,4 @@
-# List of planned features
+# List of planned features (MISP core) - mid-term
 
 * Modular import/export 
 * Custom tagging and value ($text)

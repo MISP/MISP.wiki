@@ -2,6 +2,7 @@
 
 * Modular import/export 
 * Custom tagging and value ($text)
+   * First iteration of the implementation will be basically an UI interface change to support custom $text value but it will be standard tags in the back-end (with an additional flags mentioning the origin). The first iteration will include a filtering to avoid flooding new MISP instance with those custom tags. 
 * Actionable tagging having an effect on MISP directly (UI, API, correlation) - https://github.com/MISP/misp-taxonomies/blob/master/misp/machinetag.json 
    * Hide from UI or API - Interesting "future" attributes
    * Add contributor PGP key - (distribute encrypted contact point - misp:contributor)

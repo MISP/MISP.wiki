@@ -12,8 +12,20 @@
 * Setting, filter, modify tags at pull and/or push level
 * User-defined configuration for filters, group of tags or limited categories
 * Searching within tags
+* MISP objects
+* MISP galaxies
 * Stress-test, fuzzing and benchmarking of MISP and MISP API (beta version to be pulled in PyMISP soon)
 
+# List of planned features (MISP core) - long-term
+
+* Gamification of the MISP Platform (as an option)
+  * Goal is to encourage users to contribute by offering recognition fortheir efforts.
+  * Profiles with various metrics tracking contribution.
+  * Opt-in system since it requires a loss of anonymity.
+  * Gain points by 
+    * Entering events
+    * Proposing changes (that have to be accepted to get credit)
+    * Reviewing events and pointing out false positives
 
 # Ongoing features (in alpha and coding phase)
 

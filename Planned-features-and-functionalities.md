@@ -1,6 +1,8 @@
 # List of planned features (MISP core) - mid-term
 
-* Modular import/export 
+* Modular import/export
+* Local first_seen / last_seen tags per attributes from sighting value (only being local to an instance for the first implementation).
+  * If not sighting value is set on the attribute, the value of the event is set for the first_seen and last_seen tags.
 * Custom tagging and value ($text)
    * First iteration of the implementation will be basically an UI interface change to support custom $text value but it will be standard tags in the back-end (with an additional flags mentioning the origin). The first iteration will include a filtering to avoid flooding new MISP instance with those custom tags. 
 * Actionable tagging having an effect on MISP directly (UI, API, correlation) - https://github.com/MISP/misp-taxonomies/blob/master/misp/machinetag.json 
@@ -10,7 +12,7 @@
 * Setting, filter, modify tags at pull and/or push level
 * User-defined configuration for filters, group of tags or limited categories
 * Searching within tags
-* Stress-test and benchmarking of MISP and MISP API
+* Stress-test, fuzzing and benchmarking of MISP and MISP API (beta version to be pulled in PyMISP soon)
 
 
 # Ongoing features (in alpha and coding phase)

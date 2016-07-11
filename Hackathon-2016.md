@@ -49,7 +49,8 @@ session available during the event to track down the tasks, works and open ideas
 * Expand existing modules.
 * LDAP modules expansion.
 * Improve documentation.
-* Extend misp-modules services with authentication to provide remotely accessible services to other MISPs.
+* Extend [misp-modules](https://github.com/MISP/misp-modules) services with authentication to provide remotely accessible services to other MISPs.
+* Include [cti-toolkit](https://github.com/MISP/cti-toolkit) (CERT Australia Cyber Threat Intelligence (CTI) Toolkit) as a [misp-modules](https://github.com/MISP/misp-modules) to ease the integration of TAXII services and STIX.
 
 #### misp-book and documentation
 

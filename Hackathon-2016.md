@@ -56,6 +56,7 @@ session available during the event to track down the tasks, works and open ideas
 
 * Fix the misp-book for version 2.4 including screen-shots.
 * Including a specific section about the MISP JSON format.
+* Improving the MISP project (removing the EURO coin ;-) website to also include a description of all the MISP formats, modules and tools. 
 
 #### PyMISP
 

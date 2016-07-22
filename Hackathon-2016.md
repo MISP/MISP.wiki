@@ -32,6 +32,7 @@ session available during the event to track down the tasks, works and open ideas
 * Create a tool to edit or update easily MISP taxonomies.
 * Visualize existing taxonomies and/or usage statistics (cf. MISP API to get statistics).
 * Update documentation about taxonomies and good practises.
+* Create a tool to export MISP json taxonomy to [JSON-LD](https://www.w3.org/TR/json-ld/) grammar format. A specific machine tag format might be needed in JSON-LD to support generic machine tags format.
 
 #### misp-galaxy
 

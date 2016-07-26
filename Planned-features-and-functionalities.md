@@ -62,3 +62,14 @@ For the future misp-objects integration format will be:
 }
 ~~~~
 
+## Development steps to support "Setting, filter, modify tags at pull and/or push level"
+
+- 1. Store last pull time information
+- 2. Create new fields (creation / sync date) for event_tags and proposals
+- 3. Create a new sync process for the tags alone
+- 4. Modify the UI to be able to trigger the new tag sync process per server
+- 5. Create a new tag type "immutable" tag type that can only be modified by the event owner
+
+Then in the next steps, a new mechanisms of filtering to control the event/attributes, tags will
+be done but the 5 steps before are required to go further without impacting current MISP users.
+

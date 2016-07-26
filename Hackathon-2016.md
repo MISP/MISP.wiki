@@ -61,6 +61,8 @@ session available during the event to track down the tasks, works and open ideas
 
 #### PyMISP
 
+* Automatic generation of Markdown report (then pdf) from MISP JSON files (like the OSINT feed) to human-browseable information,
+
 #### misp-workbench - data-processing - ssdc
 
 * Integration in environment

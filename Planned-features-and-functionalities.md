@@ -15,6 +15,7 @@
 * MISP objects
 * MISP galaxies
 * Stress-test, fuzzing and benchmarking of MISP and MISP API (beta version to be pulled in PyMISP soon)
+* Hashing value of an event to provide a way to do verification and integrity check (centralized way of checking UUID, hash tuple?)
 
 # List of planned features (MISP core) - long-term
 

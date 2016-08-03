@@ -6,7 +6,7 @@ software in order to improve it and make an even better tool.
 
 ## Practical details
 
-The hackathon will take place the 4th August 2016 from 10:00 until 18:00. An Etherpad will be available during the event to track the tasks and work during the Hackathon.
+The hackathon will take place the 4th August 2016 from 10:00 until 18:00. An Etherpad is vailable during the event to track the tasks and work during the Hackathon: [https://public.pad.fsfe.org/p/MISPHackathon2016](https://public.pad.fsfe.org/p/MISPHackathon2016)
 
 ### If you physically come at the hackathon
 

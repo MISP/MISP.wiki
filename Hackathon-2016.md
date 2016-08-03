@@ -24,6 +24,7 @@ session available during the event to track down the tasks, works and open ideas
 #### MISP
 
 * Taking a look at the [open issues](https://github.com/MISP/MISP/issues) and pick one or more to work on.
+* Review [current open issues](https://github.com/MISP/MISP/issues).
 
 #### misp-taxonomies
 

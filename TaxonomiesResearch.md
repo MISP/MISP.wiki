@@ -11,7 +11,7 @@ by the respective communities. MISP introduced a common set of vocabularies that
 
 The current library of misp-taxonomies includes more than 25 vocabularies including national document classification, incident classification, malware type, estimative languages. The diversity of vocabularies is inherent to the various use-cases and community relying on the MISP core software.
 
-![Overview of the MISP taxonomies](tools/docs/images/taxonomy-explanation.png)
+![Overview of the MISP taxonomies](https://raw.githubusercontent.com/MISP/misp-taxonomies/master/tools/docs/images/taxonomy-explanation.png)
 
 ## Research opportunities
 

@@ -22,7 +22,7 @@ MISP user tends to select the tags following two main approaches:
 - Using the vocabulary defined internally in their organizations
 - or relying on the sharing examples (e.g OSINT) to classify/tag the events like other organizations do.
 
-Those two approaches are often combined when an organization decide to share the information outside their organization. This approach can be time consuming for a user irregularly classifying events in MISP. This also leads to potential errors or selecting a wrong classification. The research topic would be to improve the classification by proposing recommended taxonomies and tag to a user. There are two potential approaches in this domain:
+Those two approaches are often combined when an organization decides to share the information outside their organization. This approach can be time consuming for a user irregularly classifying events in MISP. This also leads to potential errors or selecting a wrong classification. The research topic would be to improve the classification by proposing recommended taxonomies and tag to a user. There are two potential approaches in this domain:
 
 - Proposing related tags to the first tag added by a user.
 - Proposing related tags if existing information has been added to support the tagging recommendation.

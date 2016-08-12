@@ -39,5 +39,8 @@ Contraction of taxonomies or tags can usually be described by humans and these c
 
 The 25 vocabularies in MISP taxonomies showed some alignments or overlap. There are many ontology and vocabulary matching tools relying on user feedback or not. The current cyber security taxonomies were not evaluated with existing ontology matcher tools. The current MISP taxonomy could be evaluated with the existing matcher tools. Additional work would need to be done in order to rely on the JSON MISP taxonomy format.
 
+## References
 
+- [MISP taxonomies - presentation FIRST 2016](https://www.circl.lu/assets/files/misp-training/first2016/2-MISP-Taxonomies.pdf)
+- [MISP taxonomies (collaborative website)](https://github.com/MISP/misp-taxonomies)
 

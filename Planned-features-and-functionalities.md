@@ -1,6 +1,6 @@
 # List of planned features (MISP core) - mid-term
 
-* Modular import/export
+* Modular import/export API support
 * Local first_seen / last_seen tags per attributes from sighting value (only being local to an instance for the first implementation).
   * If not sighting value is set on the attribute, the value of the event is set for the first_seen and last_seen tags.
 * Custom tagging and value ($text)
@@ -14,8 +14,10 @@
 * Searching within tags
 * MISP objects
 * MISP galaxies
-* Stress-test, fuzzing and benchmarking of MISP and MISP API (beta version to be pulled in PyMISP soon)
+* Stress-test, fuzzing and benchmarking of MISP and MISP API ([beta version in PyMISP](https://github.com/MISP/PyMISP/tree/master/examples/events))
 * Hashing value of an event to provide a way to do verification and integrity check (centralized way of checking UUID, hash tuple?)
+* Voting and vetting for organization
+* Colour support (via JSON) in tags
 
 # List of planned features (MISP core) - long-term
 

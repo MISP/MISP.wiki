@@ -37,8 +37,8 @@ session available during the event to track down the tasks, works and open ideas
 
 #### misp-galaxy
 
-* Add more threat actors in [adversary-groups.json](https://github.com/MISP/misp-galaxy/blob/master/elements/adversary-groups.json) or tools used by adversaries in [threat-actor-tools.json
-](https://github.com/MISP/misp-galaxy/blob/master/elements/threat-actor-tools.json)
+* Add more threat actors in [threat-actors.json](https://github.com/MISP/misp-galaxy/blob/master/clusters/threat-actors.json) or tools used by adversaries in [tools.json
+](https://github.com/MISP/misp-galaxy/blob/master/clusters/tools.json)
 * Review the current STIX vocabulary in use in misp-galaxy. Any missing? 
 
 ### misp-objects

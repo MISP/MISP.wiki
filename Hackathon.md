@@ -66,6 +66,12 @@ session available during the event to track down the tasks, works and open ideas
 * Including a specific section about the MISP JSON format.
 * Improving the MISP project (removing the EURO coin ;-) website to also include a description of all the MISP formats, modules and tools. 
 
+#### [misp-rfc](https://github.com/MISP/misp-rfc)
+
+* Creating a new Internet-Draft for the current MISP modules communication protocol.
+* Creating a new Internet-Draft for the current MISP galaxy data format. (as the first release should be done before the hackathon)
+* Review existing Internet-Draft for errors.
+
 #### PyMISP
 
 * Automatic generation of Markdown report (then pdf) from MISP JSON files (like the OSINT feed) to human-browseable information,

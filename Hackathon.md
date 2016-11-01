@@ -1,18 +1,22 @@
 ## MISP Hackathon 2016
 
-The 4th August 2016, a MISP hackathon will take place in Luxembourg (at the local hackerspace) and also remotely.
-It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing
-software in order to improve it and make an even better tool.
+The Wed, December 7, 2016, a MISP hackathon (2nd MISP hackathon) will take place in Zurich (at SWITCH-CERT) and also remotely. It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing software in order to improve it and make an even better tool.
 
 ## Practical details
 
-The hackathon will take place the 4th August 2016 from 10:00 until 18:00. An Etherpad is available during the event to track the tasks and work during the Hackathon: [https://public.pad.fsfe.org/p/MISPHackathon2016](https://public.pad.fsfe.org/p/MISPHackathon2016)
+The hackathon will take place the 7th December 2016 from 09:00 until 18:00. An Etherpad is available during the event to track the tasks and work during the hackathon.
 
 ### If you physically come at the hackathon
 
-If you are physically present [please register](https://www.eventbrite.com/e/misp-hackathon-tickets-25734461467).
+If you are physically present [please register](https://www.eventbrite.com/e/misp-hackathon-swiss-edition-tickets-28355955426).
 
-For more [practical details about the location](https://www.hackerspace.lu/address/).
+Physical location:
+~~~~
+SWITCH-CERT
+Werdstrasse 2
+8004 Zürich
+Switzerland 
+~~~~
 
 ### If you are remotely participating to the hackathon
 
@@ -71,3 +75,12 @@ session available during the event to track down the tasks, works and open ideas
 * Use-cases
 * Provide redis export from MISP
 * Deciding on how to handle the samples
+
+
+## Historical Information Hackathon
+
+### (1st) MISP Hackathon 2016 - 4th August 
+
+The 4th August 2016, a MISP hackathon will take place in Luxembourg (at the local hackerspace) and also remotely.
+It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing
+software in order to improve it and make an even better tool.

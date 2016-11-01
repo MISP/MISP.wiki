@@ -1,5 +1,7 @@
 ## MISP Hackathon 2016
 
+![](https://github.com/MISP/MISP/blob/2.4/INSTALL/logos/hackathon.png)
+
 The Wed, December 7, 2016, a MISP hackathon (2nd MISP hackathon) will take place in Zurich (at SWITCH-CERT) and also remotely. It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing software in order to improve it and make an even better tool.
 
 ## Practical details

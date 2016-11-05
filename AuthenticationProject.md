@@ -22,11 +22,13 @@ The services should be also open source and allowing any private communities to 
 
 The existing PGP key infrastructure used by MISP users should be used.
 
-## (2) Signing and authentication of MISP events
+## (2) Signature and authentication of MISP events
 
-A method should be included to support the signing of MISP events and especially the attributes to ensure a minimal integrity published by a validated and authenticated MISP organization done in (1).
+A method should be included to support the signing of MISP events and especially the attributes to ensure a minimal integrity published by validated and authenticated MISP organizations as performed in (1).
 
 ## (3) Historical audit trail of MISP events 
+
+When a MISP event is updated, the signatures must be kept to ensure an audit trail of what was been updated and contributed over time.
 
 
 

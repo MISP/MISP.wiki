@@ -26,6 +26,8 @@ The existing PGP key infrastructure used by MISP users should be used.
 
 A method should be included to support the signing of MISP events and especially the attributes to ensure a minimal integrity published by validated and authenticated MISP organizations as performed in (1).
 
+The signature can be enabled at MISP instance level and is limited, as a first step, to the MISP.host_org_id. 
+
 ### Signature of attributes
 
 Each attribute is PGP signed by the orgc. The signature (PGP detached signature format) is encoded next to each attributes with a specific key. The signature is based on the concatenation of "type", "category", "Network activity","to_ids", "uuid", "timestamp","comment","deleted" and "value". 

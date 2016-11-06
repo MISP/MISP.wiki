@@ -15,12 +15,12 @@ The authentication of MISP organizations can also support other services like sc
 
 ## (1) Validation and authentication services to ensure trust of organizations
 
-A validation and authentication services should be provided by default in default MISP configuration to
+A validation and authentication services should be provided by default in standard MISP configuration to
 support new users a way to trust the information they received from other MISP instances or feeds.
 
 The services should be also open source and allowing any private communities to build their own validation infrastructure. A MISP instance can connect to one or more services to validate and authenticate a MISP organization.
 
-The existing PGP key infrastructure used by MISP users should be used.
+The existing PGP key infrastructure used by MISP users should be used. The MISP.host_org_id will be expanded to support an associated PGP key. The PGP key can be generated on request from MISP. The PGP uid will be the  MISP.host_org_id UUID.
 
 ## (2) Signature and authentication of MISP events
 

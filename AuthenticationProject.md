@@ -2,7 +2,7 @@
 
 Adversaries can abuse the current distribution model in MISP especially if a MISP instance is compromised or abused by malicious instances. Usually MISP communities rely on trusted partners to provide, distribute and update events among the community. 
 
-The project objective is provide a mechanism to **authenticate organisations**, **ensure the integrity of MISP events** from the authenticated organizations and provide a minimal authenticated **historical log of MISP events**.
+The project objective is provide a mechanism to **authenticate organisations**, **ensure the integrity of MISP events** (partial or complete) from the authenticated organizations.
 
 The authentication of MISP organizations can also support other services like scoring and trust evaluation. 
   
@@ -26,10 +26,22 @@ The existing PGP key infrastructure used by MISP users should be used.
 
 A method should be included to support the signing of MISP events and especially the attributes to ensure a minimal integrity published by validated and authenticated MISP organizations as performed in (1).
 
-## (3) Historical audit trail of MISP events 
+### Signature of attributes
 
-When a MISP event is updated, the signatures must be kept to ensure an audit trail of what was been updated and contributed over time.
+Each attribute is PGP signed by the orgc. The signature (PGP detached signature format) is encoded next to each attributes with a specific key. The signature is based on the concatenation of "type", "category", "Network activity","to_ids", "uuid", "timestamp","comment","deleted" and "value". 
 
+The key used is "sig".
 
+### Signature of event-level attribute
+
+The event-level attribute is PGP signed by the orgc. The signature (PGP detached signature format) is encoded next to the event-level attribute.  The signature is based on the concatenation of the "date", "threat_level_id","info","uuid","analysis" and "timestamp".
+ 
+The key used is "sig".
+
+### Signature of the event
+
+The global signature of the event is the sorted concatenation of all sig at attributes levels with the event-level attribute signature. The signature (PGP detached signature format) is at event-level attribute.
+
+The key used is "global-sig".
 
   

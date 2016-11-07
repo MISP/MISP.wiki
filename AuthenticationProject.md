@@ -1,8 +1,8 @@
 # Authentication Project in MISP
 
-Adversaries can abuse the current distribution model in MISP especially if a MISP instance is compromised or abused by malicious instances. Usually MISP communities rely on trusted partners to provide, distribute and update events among the community. 
+Adversaries can abuse the current distribution model in MISP, especially if a connected MISP instance is operated carelessly, or compromised and abused by malicious instances. Usually, MISP communities rely on trusted partners to provide, distribute and update events among the community. 
 
-The project objective is provide a mechanism to **authenticate organisations**, **ensure the integrity of MISP events** (partial or complete) from the authenticated organizations.
+The project objective is to provide a mechanism to **authenticate organisations**, **ensuring the integrity of MISP events** (partial or complete) from authenticated organizations.
 
 The authentication of MISP organizations can also support other services like scoring and trust evaluation. 
   
@@ -15,10 +15,10 @@ The authentication of MISP organizations can also support other services like sc
 
 ## (1) Validation and authentication services to ensure trust of organizations
 
-A validation and authentication services should be provided by default in standard MISP configuration to
+A validation and authentication service should be provided by default in the standard MISP configuration to
 support new users a way to trust the information they received from other MISP instances or feeds.
 
-The services should be also open source and allowing any private communities to build their own validation infrastructure. A MISP instance can connect to one or more services to validate and authenticate a MISP organization.
+The services should also be open source and allowing any private communities to build their own validation infrastructure. A MISP instance can connect to one or more services to validate and authenticate a MISP organization.
 
 The existing PGP key infrastructure used by MISP users should be used. The MISP.host_org_id will be expanded to support an associated PGP key. The PGP key can be generated on request from MISP. The PGP uid will be the  MISP.host_org_id UUID.
 

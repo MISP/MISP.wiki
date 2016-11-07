@@ -30,7 +30,7 @@ The signature can be enabled at MISP instance level and is limited, as a first s
 
 ### Signature of attributes
 
-Each attribute is PGP signed by the orgc. The signature (PGP detached signature format) is encoded next to each attributes with a specific key. The signature is based on the concatenation of "type", "category", "Network activity","to_ids", "uuid", "timestamp","comment","deleted" and "value". 
+Each attribute is PGP signed by the orgc. The signature (PGP detached signature format) is encoded next to each attributes with a specific key. The signature is based on the concatenation of "type", "category","to_ids", "uuid", "timestamp","comment","deleted" and "value". 
 
 The key used is "sig".
 

@@ -44,6 +44,6 @@ The key used is "sig".
 
 The global signature of the event is the sorted concatenation of all sig at attributes levels with the event-level attribute signature. The signature (PGP detached signature format) is at event-level attribute.
 
-The key used is "global-sig".
+The key used is "global_sig".
 
   

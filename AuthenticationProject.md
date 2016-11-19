@@ -46,4 +46,7 @@ The global signature of the event is the sorted concatenation of all sig at attr
 
 The key used is "global_sig".
 
+# Notes
+
+* The distribution is not signed as this is updated following the distribution rule. Maybe signing the organisation only or the distribution all would make sense.
   

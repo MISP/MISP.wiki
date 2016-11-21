@@ -49,4 +49,13 @@ The key used is "global_sig".
 # Notes
 
 * The distribution is not signed as this is updated following the distribution rule. Maybe signing the organisation only or the distribution all would make sense.
-  
+
+# MISP-core implementation
+
+1. MISP gets user request to validate
+2. MISP sends event to python simple-zmq service
+3. Python service gets event and fetches creator org key from external service
+4. Python service validates full package, event metadata, attributes
+5. Python service (a.) pushes results back via API / (b.) puts the results in ZMQ
+6. (if b.) polls ZMQ for results
+   6.ii updates events from ZMQ when they are found in the queue

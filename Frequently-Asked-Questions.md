@@ -107,19 +107,19 @@ the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users
 
   This is most likely due to the fact that MISP did not clean up expired sessions prior to version 2.4.51 automatically and relied on a site admin occasionally cleaning it up using the button found on the diagnostics page. Once you upgrade to 2.4.51, MISP will try to cull the table with each page load by a site-admin, which in some cases if the table has grown to extreme sizes it will get stuck on. To resolve the issue, log into mysql:
 
-`mysql -u [misp-db-user-name] -p [misp-db-name];`
+   `mysql -u [misp-db-user-name] -p [misp-db-name];`
 
-and execute the following commands:
+   and execute the following commands:
 
-```
-DROP cake_sessions;
-CREATE TABLE IF NOT EXISTS `cake_sessions` (
-  `id` varchar(255) COLLATE utf8_bin NOT NULL DEFAULT '',
-  `data` text COLLATE utf8_bin NOT NULL,
-  `expires` int(11) NOT NULL,
-  PRIMARY KEY (`id`),
-  INDEX `expires` (`expires`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
-```
+   ```
+   DROP cake_sessions;
+   CREATE TABLE IF NOT EXISTS `cake_sessions` (
+     `id` varchar(255) COLLATE utf8_bin NOT NULL DEFAULT '',
+     `data` text COLLATE utf8_bin NOT NULL,
+     `expires` int(11) NOT NULL,
+     PRIMARY KEY (`id`),
+     INDEX `expires` (`expires`)
+   ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
+   ```
 
-After this everything should work and the session table will be trimmed each time a site admin loads a page.
+   After this everything should work and the session table will be trimmed each time a site admin loads a page.

@@ -102,3 +102,24 @@ the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users
    You can use a generic script called IOC parser (https://github.com/armbues/ioc_parser) or use a script published by Palo Alto to convert IOC parser output to a MISP event (https://github.com/PaloAltoNetworks-BD/report_to_misp/). You have also the option to select all the text and paste it in the free-text import form.
 
   Another option is the new [OCR import module](https://github.com/MISP/misp-modules) that can be used via the import modules. You will need to install the OCR software tesseract.
+
+8. I am having trouble updating beyond version 2.4.50 (stuck loading any page beyond the login), what can I do?
+
+  This is most likely due to the fact that MISP did not clean up expired sessions prior to version 2.4.51 automatically and relied on a site admin occasionally cleaning it up using the button found on the diagnostics page. Once you upgrade to 2.4.51, MISP will try to cull the table with each page load by a site-admin, which in some cases if the table has grown to extreme sizes it will get stuck on. To resolve the issue, log into mysql:
+
+`mysql -u [misp-db-user-name] -p [misp-db-name];`
+
+and execute the following commands:
+
+```
+DROP cake_sessions;
+CREATE TABLE IF NOT EXISTS `cake_sessions` (
+  `id` varchar(255) COLLATE utf8_bin NOT NULL DEFAULT '',
+  `data` text COLLATE utf8_bin NOT NULL,
+  `expires` int(11) NOT NULL,
+  PRIMARY KEY (`id`),
+  INDEX `expires` (`expires`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
+```
+
+After this everything should work and the session table will be trimmed each time a site admin loads a page.

@@ -74,6 +74,7 @@ session available during the event to track down the tasks, works and open ideas
 * Creating a new Internet-Draft for the current MISP modules communication protocol.
 * Creating a new Internet-Draft for the current MISP galaxy data format. (as the first release should be done before the hackathon)
 * Review existing Internet-Draft for errors.
+* Creating a new Internet-Draft for the MISP digital signature (based on the current PyMISP implementation).
 
 #### PyMISP
 

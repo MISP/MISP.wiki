@@ -48,6 +48,7 @@ session available during the event to track down the tasks, works and open ideas
 * Add more threat actors in [threat-actors.json](https://github.com/MISP/misp-galaxy/blob/master/clusters/threat-actors.json) or tools used by adversaries in [tools.json
 ](https://github.com/MISP/misp-galaxy/blob/master/clusters/tools.json)
 * Review the current STIX vocabulary in use in misp-galaxy. Any missing? 
+* Add more adversary models or other models that could be used.
 
 ### misp-objects
 

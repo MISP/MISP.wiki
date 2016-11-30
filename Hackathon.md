@@ -31,6 +31,7 @@ session available during the event to track down the tasks, works and open ideas
 
 * Taking a look at the [open issues](https://github.com/MISP/MISP/issues) and pick one or more to work on.
 * Review [current open issues](https://github.com/MISP/MISP/issues).
+* Converting [TIQ-test](https://github.com/mlsecproject/tiq-test) into Python and review this can be integrated in the feed system.
 
 #### misp-taxonomies
 

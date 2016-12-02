@@ -8,6 +8,12 @@ the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users
 
     A number of companies are also offering custom development, consulting, and support around MISP, please check [the support page of the MISP Project website](http://www.misp-project.org/#support).
 
+2. What are the hardware requirements?
+
+    From a hardware perspective, MISP's requirements are quite humble, a webserver with 2+ cores and 8-16 GB of memory should be plenty, though more is always better of course. A lot of it depends on the data set and the number of users you are dealing with. 
+
+    For software we recommend a standard LAMP stack on top of Ubuntu 16.04. For details on the exact dependencies please refer to the installation guide (https://github.com/MISP/MISP/blob/2.4/INSTALL/INSTALL.ubuntu1604.txt) as well as the requirements for the MISP modules (https://github.com/MISP/misp-modules/blob/master/REQUIREMENTS). 
+
 ***
 # Specific questions
 1. Can I configure MISP encrypted notification emails to contain more information in the subject?

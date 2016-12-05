@@ -33,6 +33,7 @@ session available during the event to track down the tasks, works and open ideas
 * Review [current open issues](https://github.com/MISP/MISP/issues).
 * Converting [TIQ-test](https://github.com/mlsecproject/tiq-test) into Python and review this can be integrated in the feed system.
 * Improving auto-misp / automating the installation of MISP under Ubuntu 16.04
+* Improving the correlation graphing of MISP (add Tags / Galaxies)
 
 #### misp-taxonomies
 

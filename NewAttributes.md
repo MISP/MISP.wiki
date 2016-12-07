@@ -13,6 +13,8 @@
 *  Category: "Other" ```datetime``` - - flag ids:no https://github.com/MISP/MISP/issues/921 
 *  Category: "Other" ```cpe``` - string (cpe 2.2/2.3 regex) - flag ids:no https://github.com/MISP/MISP/issues/1187
 *  Category: "Other" ```port``` - int - flag ids:no https://github.com/MISP/MISP/issues/642
+*  Category: "Network activity" ```ip-dst:port``` flag ids:yes 
+*  Category: "Network activity" ```hostname:port``` flag ids:yes
 *  Category: "Payload delivery" ```email-dst-display-name``` https://github.com/MISP/MISP/issues/1108
 *  Category: "Payload delivery" ```email-src-display-name``` https://github.com/MISP/MISP/issues/1108
 *  Category: "Payload delivery" ```email-headers``` https://github.com/MISP/MISP/issues/1108

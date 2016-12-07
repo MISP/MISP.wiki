@@ -3,7 +3,7 @@
 * ```Support Tool``` - description "Tools supporting analysis or detection of the event" 
    * link, text, attachment and comment  https://github.com/MISP/MISP/issues/1108#issuecomment-255714874
 * ```Social Network``` - description "Social networks and platforms"
-* ```Passenger Information``` - description "Air Passenger Name Record and Information"
+* ```Person``` - description "A human being - natural person"
 
 # New attributes to be added in 2.4.57
 
@@ -26,31 +26,31 @@
 *  Category: "Social Network" ```github-organisation``` flag ids:no
 *  Category: "Social Network" ```jabber-id``` flag ids:no
 *  Category: "Social Network" ```email``` flag ids:no    - email-src/email-dst?
-*  Category: "Passenger Information" ```first-name``` https://github.com/MISP/MISP/issues/1634
-*  Category: "Passenger Information" ```middle-name```
-*  Category: "Passenger Information" ```last-name```
-*  Category: "Passenger Information" ```date-of-birth```
-*  Category: "Passenger Information" ```place-of-birth```
-*  Category: "Passenger Information" ```gender```
-*  Category: "Passenger Information" ```passport-number```
-*  Category: "Passenger Information" ```passport-country```
-*  Category: "Passenger Information" ```passport-expiration```
-* Category: "Passenger Information" ```redress-number```
-* Category: "Passenger Information" ```nationality```
-* Category: "Passenger Information" ```visa-number```
-* Category: "Passenger Information" ```issue-date-of-the-visa```
-* Category: "Passenger Information" ```place-of-issuance-of-the-visa```
-* Category: "Passenger Information" ```primary-residence```
-* Category: "Passenger Information" ```country-of-residence```
-* Category: "Passenger Information" ```special-service-requests```
-* Category: "Passenger Information" ```frequent-flyer-number```
-* Category: "Passenger Information" ```comments```
-* Category: "Passenger Information" ```remarks```
-* Category: "Passenger Information" ```travel-details```
-* Category: "Passenger Information" ```payment-details```
-* Category: "Passenger Information" ```Place/Port of Original Embarkation```
-* Category: "Passenger Information" ```Place/Port of Clearance```
-* Category: "Passenger Information" ```Place/Port of Onward Foreign Destination```
-* Category: "Passenger Information" ```Passenger Name Record Locator Number```
+*  Category: "Person" ```first-name``` https://github.com/MISP/MISP/issues/1634
+*  Category: "Person" ```middle-name```
+*  Category: "Person" ```last-name```
+*  Category: "Person" ```date-of-birth```
+*  Category: "Person" ```place-of-birth```
+*  Category: "Person" ```gender```
+*  Category: "Person" ```passport-number```
+*  Category: "Person" ```passport-country```
+*  Category: "Person" ```passport-expiration```
+* Category: "Person" ```redress-number```
+* Category: "Person" ```nationality```
+* Category: "Person" ```visa-number```
+* Category: "Person" ```issue-date-of-the-visa```
+* Category: "Person" ```place-of-issuance-of-the-visa```
+* Category: "Person" ```primary-residence```
+* Category: "Person" ```country-of-residence```
+* Category: "Person" ```special-service-requests```
+* Category: "Person" ```frequent-flyer-number```
+* Category: "Person" ```comments```
+* Category: "Person" ```remarks```
+* Category: "Person" ```travel-details```
+* Category: "Person" ```payment-details```
+* Category: "Person" ```place-port-of-original-embarkation```
+* Category: "Person" ```place-port-of-clearance```
+* Category: "Person" ```place-port-of-onward-foreign-destination```
+* Category: "Person" ```passenger-name-record-locator-number```
 
 All "other" types are mainly there for the misp-object release. 

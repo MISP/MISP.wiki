@@ -15,5 +15,9 @@
 *  Category: "Payload delivery" ```email-dst-display-name``` https://github.com/MISP/MISP/issues/1108
 *  Category: "Payload delivery" ```email-src-display-name``` https://github.com/MISP/MISP/issues/1108
 *  Category: "Payload delivery" ```email-headers``` https://github.com/MISP/MISP/issues/1108
+*  Category: "Payload delivery" ```email-reply-to``` https://github.com/MISP/MISP/issues/460
+*  Category: "Payload delivery" ```email-x-mailer``` https://github.com/MISP/MISP/issues/460
+*  Category: "Payload delivery" ```email-mime-boundary``` https://github.com/MISP/MISP/issues/460
+*  Category: "Payload delivery" ```email-thread-index``` https://github.com/MISP/MISP/issues/460
 
 All "other" types are mainly there for the misp-object release. 

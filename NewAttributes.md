@@ -17,7 +17,7 @@
 *  Category: "Network activity" ```hostname:port``` flag ids:yes
 *  Category: "Payload delivery" ```email-dst-display-name``` https://github.com/MISP/MISP/issues/1108
 *  Category: "Payload delivery" ```email-src-display-name``` https://github.com/MISP/MISP/issues/1108
-*  Category: "Payload delivery" ```email-headers``` https://github.com/MISP/MISP/issues/1108
+*  Category: "Payload delivery" ```email-header``` https://github.com/MISP/MISP/issues/1108
 *  Category: "Payload delivery" ```email-reply-to``` https://github.com/MISP/MISP/issues/460
 *  Category: "Payload delivery" ```email-x-mailer``` https://github.com/MISP/MISP/issues/460
 *  Category: "Payload delivery" ```email-mime-boundary``` https://github.com/MISP/MISP/issues/460

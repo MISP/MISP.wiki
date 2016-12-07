@@ -22,6 +22,7 @@
 *  Category: "Payload delivery" ```email-x-mailer``` https://github.com/MISP/MISP/issues/460
 *  Category: "Payload delivery" ```email-mime-boundary``` https://github.com/MISP/MISP/issues/460
 *  Category: "Payload delivery" ```email-thread-index``` https://github.com/MISP/MISP/issues/460
+*  Category: "Payload delivery" ```email-message-id``` 
 *  Category: "Payload delivery" ```pehash``` https://github.com/MISP/MISP/issues/460
 *  Category: "Social Network" ```github-username``` flag ids:no
 *  Category: "Social Network" ```github-repository``` flag ids:no

@@ -26,7 +26,7 @@
 *  Category: "Social Network" ```github-organisation``` flag ids:no
 *  Category: "Social Network" ```jabber-id``` flag ids:no
 *  Category: "Social Network" ```email``` flag ids:no    - email-src/email-dst?
-*  Category: "Passenger Information" ```first-name```
+*  Category: "Passenger Information" ```first-name``` https://github.com/MISP/MISP/issues/1634
 *  Category: "Passenger Information" ```middle-name```
 *  Category: "Passenger Information" ```last-name```
 *  Category: "Passenger Information" ```date-of-birth```

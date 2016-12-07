@@ -20,5 +20,11 @@
 *  Category: "Payload delivery" ```email-mime-boundary``` https://github.com/MISP/MISP/issues/460
 *  Category: "Payload delivery" ```email-thread-index``` https://github.com/MISP/MISP/issues/460
 *  Category: "Payload delivery" ```pehash``` https://github.com/MISP/MISP/issues/460
+*  Category: "Social Network" ```github-username``` flag ids:no
+*  Category: "Social Network" ```github-repository``` flag ids:no
+*  Category: "Social Network" ```github-organization``` flag ids:no
+*  Category: "Social Network" ```jabber-id``` flag ids:no
+*  Category: "Social Network" ```email``` flag ids:no    - email-src/email-dst?
+
 
 All "other" types are mainly there for the misp-object release. 

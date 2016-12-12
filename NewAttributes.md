@@ -55,5 +55,6 @@
 * Category: "Person" ```place-port-of-clearance```
 * Category: "Person" ```place-port-of-onward-foreign-destination```
 * Category: "Person" ```passenger-name-record-locator-number```
+* Cateogyr: "Network" ```url-regex```([Issue 120](https://github.com/MISP/MISP/issues/120))
 
 All "other" types are mainly there for the misp-object release. 

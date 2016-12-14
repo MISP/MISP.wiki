@@ -129,3 +129,13 @@ the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users
    ```
 
    After this everything should work and the session table will be trimmed each time a site admin loads a page.
+
+8. I have many failed jobs when doing email notification. What should I do?
+
+  This is most probably due to some encryption failing for some users. We strongly advise to review the current
+  PGP keys and to ensure that they keys are not expired or not supported. The keys can be reviewed at the following
+  location in MISP:
+
+  ```
+  https://<YOUR MISP URL>/users/verifyGPG
+  ```

@@ -57,6 +57,7 @@
 * Category: "Person" ```passenger-name-record-locator-number```
 * Category: "Other" ```cidr-block```
 * Category: "External Analysis" / "Payload Delivery" ```targeted-threat-index``` https://github.com/MISP/MISP/issues/317 - type was there but no category
+ -> https://citizenlab.org/2013/10/targeted-threat-index/ to moved as a taxonomy.
 
 All "other" types are mainly there for the misp-object release. 
 

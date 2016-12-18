@@ -56,6 +56,7 @@
 * Category: "Person" ```place-port-of-onward-foreign-destination```
 * Category: "Person" ```passenger-name-record-locator-number```
 * Category: "Other" ```cidr-block```
+* Category: "External Analysis" / "Payload Delivery" ```targeted-threat-index``` https://github.com/MISP/MISP/issues/317 - type was there but no category
 
 All "other" types are mainly there for the misp-object release. 
 

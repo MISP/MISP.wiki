@@ -13,7 +13,7 @@
 * User-defined configuration for filters, group of tags or limited categories
 * Searching within tags
 * MISP objects
-* MISP galaxies
+* MISP galaxies - First version implemented in 2.4.56
 * Stress-test, fuzzing and benchmarking of MISP and MISP API ([beta version in PyMISP](https://github.com/MISP/PyMISP/tree/master/examples/events))
 * Hashing value of an event to provide a way to do verification and integrity check (centralized way of checking UUID, hash tuple?)
 * Voting and vetting for organization

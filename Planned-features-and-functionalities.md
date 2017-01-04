@@ -11,13 +11,10 @@
 * Tagging at attributes level
 * Setting, filter, modify tags at pull and/or push level
 * User-defined configuration for filters, group of tags or limited categories
-* Searching within tags
 * MISP objects
-* MISP galaxies - First version implemented in 2.4.56
 * Stress-test, fuzzing and benchmarking of MISP and MISP API ([beta version in PyMISP](https://github.com/MISP/PyMISP/tree/master/examples/events))
 * Hashing value of an event to provide a way to do verification and integrity check (centralized way of checking UUID, hash tuple?)
 * Voting and vetting for organization
-* Colour support (via JSON) in tags
 
 # List of planned features (MISP core) - long-term
 
@@ -78,3 +75,9 @@ For the future misp-objects integration format will be:
 Then in the next steps, a new mechanisms of filtering to control the event/attributes, tags will
 be done but the 5 steps before are required to go further without impacting current MISP users.
 
+
+# Implemented features
+
+* Colour support (via JSON) in tags - 2.4.59
+* MISP galaxies - First version implemented in 2.4.56
+* Searching within tags - 2.4.52

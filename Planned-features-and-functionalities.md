@@ -29,6 +29,7 @@
     * Entering events
     * Proposing changes (that have to be accepted to get credit)
     * Reviewing events and pointing out false positives
+  * Synchronise discussions belonging to events
 
  * Statistical analysis of feeds and server
    * Maybe something similar to https://github.com/mlsecproject/tiq-test "Dataviz and Statistical Analysis of Threat Intelligence Indicator feeds"

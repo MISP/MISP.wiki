@@ -143,10 +143,15 @@ the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users
 10. I have issues with pushing events
 
   What does connection test for the specific server telling?
+
   Is the event you assume is ready to push published?
+
   Is the distribution level set to not to restricted?
+
   Have you enabled push in the server config you want to push to?
+
   Do you have any limitations to the push rules e.g. limited to a certain TLP Level tag?
+
   What is written in your job log?
   ```
   https://<YOUR MISP URL>/jobs/index

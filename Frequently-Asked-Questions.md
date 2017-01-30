@@ -130,7 +130,7 @@ the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users
 
    After this everything should work and the session table will be trimmed each time a site admin loads a page.
 
-8. I have many failed jobs when doing email notification. What should I do?
+9. I have many failed jobs when doing email notification. What should I do?
 
   This is most probably due to some encryption failing for some users. We strongly advise to review the current
   PGP keys and to ensure that they keys are not expired or not supported. The keys can be reviewed at the following
@@ -139,3 +139,16 @@ the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users
   ```
   https://<YOUR MISP URL>/users/verifyGPG
   ```
+
+10. I have issues with pushing events
+
+  What does connection test for the specific server telling?
+  Is the event you assume is ready to push published?
+  Is the distribution level set to not to restricted?
+  Have you enabled push in the server config you want to push to?
+  Do you have any limitations to the push rules e.g. limited to a certain TLP Level tag?
+  What is written in your job log?
+  ```
+  https://<YOUR MISP URL>/jobs/index
+  ```   
+  Have a look at: /var/www/MISP/app/tmp/logs and /var/log/apache2/misp

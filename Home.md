@@ -1,6 +1,8 @@
-Welcome to the MISP wiki!
+![logo](https://raw.githubusercontent.com/MISP/MISP/2.4/INSTALL/logos/misp-logo.png "MISP")
 
-Have a look at the right menu for existing pages.
+The MISP wiki is used for ongoing developments and work-in-progress.
 
-We also invite you to check out the website: http://misp-project.org.
+Have a look at the right menu for existing pages and projects.
+
+If you are interested into generic information about [MISP, threat sharing](https://www.misp.software/).
 

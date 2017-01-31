@@ -157,3 +157,13 @@ the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users
   https://<YOUR MISP URL>/jobs/index
   ```   
   Have a look at: /var/www/MISP/app/tmp/logs and /var/log/apache2/misp
+
+11. I have many users or API access, what's the best PHP session handler?
+
+  We strongly recommend production-level MISP installation to rely on PHP session in Redis. As Redis is already part
+  of a standard MISP setup, we recommend to enable the redis session handling. To configure the redis session handling in PHP, edit : 
+
+  ~~~
+  session.save_handler = redis
+  session.save_path = "tcp://127.0.0.1:6379
+  ~~~

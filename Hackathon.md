@@ -2,22 +2,22 @@
 
 ![](https://github.com/MISP/MISP/blob/2.4/INSTALL/logos/hackathon.png)
 
-The Wed, December 7, 2016, a MISP hackathon (2nd MISP hackathon) will take place in Zurich (at SWITCH-CERT) and also remotely. It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing software in order to improve it and make an even better tool.
+The Wed, February 8, 2017, a MISP hackathon (3nd MISP hackathon) will take place in Luxembourg (at hackerspace.lu) and also remotely. It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing software in order to improve it and make an even better tool.
 
 ## Practical details
 
-The hackathon will take place the 7th December 2016 from 09:00 until 18:00. An Etherpad is available during the event to track the tasks and work during the hackathon.
+The hackathon will take place the 8th February 2017 from 09:00 until 18:00. An Etherpad is available during the event to track the tasks and work during the hackathon.
 
 ### If you physically come at the hackathon
 
-If you are physically present [please register](https://www.eventbrite.com/e/misp-hackathon-swiss-edition-tickets-28355955426).
+If you are physically present [please register](https://www.eventbrite.com/e/misp-hackathon-3-tickets-30488596212).
 
 Physical location:
 ~~~~
-SWITCH-CERT
-Werdstrasse 2
-8004 Zürich
-Switzerland 
+Level2
+87, route de Thionville
+L-2611 Luxembourg
+Luxembourg
 ~~~~
 
 ### If you are remotely participating to the hackathon
@@ -97,3 +97,7 @@ session available during the event to track down the tasks, works and open ideas
 The 4th August 2016, a MISP hackathon will take place in Luxembourg (at the local hackerspace) and also remotely.
 It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing
 software in order to improve it and make an even better tool.
+
+## (2nd) MISP Hackathon 2016 - 7th December
+
+The Wed, December 7, 2016, a MISP hackathon (2nd MISP hackathon) will take place in Zurich (at SWITCH-CERT) and also remotely. It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing software in order to improve it and make an even better tool.

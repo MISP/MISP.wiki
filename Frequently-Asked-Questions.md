@@ -170,4 +170,4 @@ the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users
 
 12. Upgrading from MISP 2.4.65 to MISP 2.4.66 - Unable to merge due to the Composer file.
 
-In MISP 2.4.66, Composer is included by default to avoid the risk of downloading a rogue PHP Composer version (if the composer repository is compromised or MiTM are performed) via the download and php execution. But when upgrading (via a git pull), the git merge process might complain about the composer phar file still there. You can safely remove that file and `git pull origin 2.4` again.
+In MISP 2.4.66, Composer is included by default to avoid the risk of downloading a rogue PHP Composer version (if the composer repository is compromised or MiTM are performed) via the download and php execution. But when upgrading (via a git pull), the git merge process might complain about the composer phar file still being there. You can safely remove that file and `git pull origin 2.4` again.

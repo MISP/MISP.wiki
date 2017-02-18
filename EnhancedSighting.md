@@ -3,7 +3,7 @@
 The original version of sighting was basically very minimal (even if this is was already an improvement over the STIX 1.0 sighting). 
 
 
-## Current format
+## Old format (pre 2.4.65)
 ~~~
 +---------------+------------+------+-----+---------+----------------+
 | Field         | Type       | Null | Key | Default | Extra          |
@@ -16,7 +16,7 @@ The original version of sighting was basically very minimal (even if this is was
 +---------------+------------+------+-----+---------+----------------+
 ~~~
 
-## Extended format
+## Extended format (starting from 2.4.66)
 
 Based on common use-cases, sighting can come from various ```source``` (honeypot,
 IDS sensor id, SIEM). ```source``` is an optional free text field assigned by the organisation

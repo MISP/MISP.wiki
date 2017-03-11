@@ -1,9 +1,15 @@
 ## Core
 
-* Update version in the VERSION.json file (don't forget to commit it
+* Update version in the VERSION.json file (don't forget to commit it)
 
 ~~~~
 {"major":2, "minor":4, "hotfix":x}
+~~~~
+
+* Update the PyMISP recommended version in [app/Controller/AppController.php](https://github.com/MISP/MISP/blob/2.4/app/Controller/AppController.php)
+
+~~~~
+public $pyMispVersion = '2.4.x';
 ~~~~
 
 * Tagging the HEAD with the appropriate version

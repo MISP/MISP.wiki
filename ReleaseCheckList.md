@@ -12,6 +12,12 @@
 public $pyMispVersion = '2.4.x';
 ~~~~
 
+* Change the javascript query string whenever the misp.js file gets altered to force a re-download.
+
+~~~~
+private $__jsVersion = '2.4.x';
+~~~~
+
 * Tagging the HEAD with the appropriate version
   * Format is v2.4.x where x is your release version
   * It's highly recommended to sign (-s) with PGP while tagging a release

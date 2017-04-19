@@ -8,6 +8,12 @@ the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users
 
     A number of companies are also offering custom development, consulting, and support around MISP, please check [the support page of the MISP Project website](http://www.misp-project.org/#support).
 
+2. What are the hardware requirements?
+
+    From a hardware perspective, MISP's requirements are quite humble, a webserver with 2+ cores and 8-16 GB of memory should be plenty, though more is always better of course. A lot of it depends on the data set and the number of users you are dealing with. 
+
+    For software we recommend a standard LAMP stack on top of Ubuntu 16.04. For details on the exact dependencies please refer to the installation guide (https://github.com/MISP/MISP/blob/2.4/INSTALL/INSTALL.ubuntu1604.txt) as well as the requirements for the MISP modules (https://github.com/MISP/misp-modules/blob/master/REQUIREMENTS). 
+
 ***
 # Specific questions
 1. Can I configure MISP encrypted notification emails to contain more information in the subject?
@@ -102,3 +108,66 @@ the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users
    You can use a generic script called IOC parser (https://github.com/armbues/ioc_parser) or use a script published by Palo Alto to convert IOC parser output to a MISP event (https://github.com/PaloAltoNetworks-BD/report_to_misp/). You have also the option to select all the text and paste it in the free-text import form.
 
   Another option is the new [OCR import module](https://github.com/MISP/misp-modules) that can be used via the import modules. You will need to install the OCR software tesseract.
+
+8. I am having trouble updating beyond version 2.4.50 (stuck loading any page beyond the login), what can I do?
+
+  This is most likely due to the fact that MISP did not clean up expired sessions prior to version 2.4.51 automatically and relied on a site admin occasionally cleaning it up using the button found on the diagnostics page. Once you upgrade to 2.4.51, MISP will try to cull the table with each page load by a site-admin, which in some cases if the table has grown to extreme sizes it will get stuck on. To resolve the issue, log into mysql:
+
+   `mysql -u [misp-db-user-name] -p [misp-db-name];`
+
+   and execute the following commands:
+
+   ```
+   DROP cake_sessions;
+   CREATE TABLE IF NOT EXISTS `cake_sessions` (
+     `id` varchar(255) COLLATE utf8_bin NOT NULL DEFAULT '',
+     `data` text COLLATE utf8_bin NOT NULL,
+     `expires` int(11) NOT NULL,
+     PRIMARY KEY (`id`),
+     INDEX `expires` (`expires`)
+   ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
+   ```
+
+   After this everything should work and the session table will be trimmed each time a site admin loads a page.
+
+9. I have many failed jobs when doing email notification. What should I do?
+
+  This is most probably due to some encryption failing for some users. We strongly advise to review the current
+  PGP keys and to ensure that they keys are not expired or not supported. The keys can be reviewed at the following
+  location in MISP:
+
+  ```
+  https://<YOUR MISP URL>/users/verifyGPG
+  ```
+
+10. I have issues with pushing events
+
+  What does connection test for the specific server telling?
+
+  Is the event you assume is ready to push published?
+
+  Is the distribution level set to not to restricted?
+
+  Have you enabled push in the server config you want to push to?
+
+  Do you have any limitations to the push rules e.g. limited to a certain TLP Level tag?
+
+  What is written in your job log?
+  ```
+  https://<YOUR MISP URL>/jobs/index
+  ```   
+  Have a look at: /var/www/MISP/app/tmp/logs and /var/log/apache2/misp
+
+11. I have many users or API access, what's the best PHP session handler?
+
+  We strongly recommend production-level MISP installation to rely on PHP session in Redis. As Redis is already part
+  of a standard MISP setup, we recommend to enable the redis session handling. To configure the redis session handling in PHP, edit : 
+
+  ~~~
+  session.save_handler = redis
+  session.save_path = "tcp://127.0.0.1:6379
+  ~~~
+
+12. Upgrading from MISP 2.4.65 to MISP 2.4.66 - Unable to merge due to the Composer file.
+
+In MISP 2.4.66, Composer is included by default to avoid the risk of downloading a rogue PHP Composer version (if the composer repository is compromised or MiTM are performed) via the download and php execution. But when upgrading (via a git pull), the git merge process might complain about the composer phar file still being there. You can safely remove that file and `git pull origin 2.4` again.

@@ -30,7 +30,7 @@ The signature can be enabled at MISP instance level and is limited, as a first s
 
 ### Signature of attributes
 
-Each attribute is PGP signed by the orgc. The signature (PGP detached signature format) is encoded next to each attributes with a specific key. The signature is based on the concatenation of "type", "category", "Network activity","to_ids", "uuid", "timestamp","comment","deleted" and "value". 
+Each attribute is PGP signed by the orgc. The signature (PGP detached signature format) is encoded next to each attributes with a specific key. The signature is based on the concatenation of "type", "category","to_ids", "uuid", "timestamp","comment","deleted" and "value". 
 
 The key used is "sig".
 
@@ -44,6 +44,18 @@ The key used is "sig".
 
 The global signature of the event is the sorted concatenation of all sig at attributes levels with the event-level attribute signature. The signature (PGP detached signature format) is at event-level attribute.
 
-The key used is "global-sig".
+The key used is "global_sig".
 
-  
+# Notes
+
+* The distribution is not signed as this is updated following the distribution rule. Maybe signing the organisation only or the distribution all would make sense.
+
+# MISP-core implementation
+
+1. MISP gets user request to validate
+2. MISP sends event to python simple-zmq service
+3. Python service gets event and fetches creator org key from external service
+4. Python service validates full package, event metadata, attributes
+5. Python service (a.) pushes results back via API / (b.) puts the results in ZMQ
+6. (if b.) polls ZMQ for results
+   6.ii updates events from ZMQ when they are found in the queue

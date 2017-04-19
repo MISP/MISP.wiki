@@ -9,7 +9,7 @@ by the respective communities. MISP introduced a common set of vocabularies that
 - The tag representation doesn't need a complex underlying data structure (e.g. relational database can be used but also simple key-value storage).
 - The impact of introducing taxonomies in an user-interface should be limited.
 
-The current library of misp-taxonomies includes more than 25 vocabularies including national document classification, incident classification, malware type, estimative languages. The diversity of vocabularies is inherent to the various use-cases and community relying on the MISP core software.
+The current library of misp-taxonomies includes more than 34 vocabularies including national document classification, incident classification, malware type, estimative languages. The diversity of vocabularies is inherent to the various use-cases and community relying on the MISP core software.
 
 ![Overview of the MISP taxonomies](https://raw.githubusercontent.com/MISP/misp-taxonomies/master/tools/docs/images/taxonomy-explanation.png)
 
@@ -37,7 +37,7 @@ Contraction of taxonomies or tags can usually be described by humans and these c
 
 ### Mapping and Alignment of Taxonomies
 
-The 25 vocabularies in MISP taxonomies showed some alignments or overlap. There are many ontology and vocabulary matching tools relying on user feedback or not. The current cyber security taxonomies were not evaluated with existing ontology matcher tools. The current MISP taxonomy could be evaluated with the existing matcher tools. Additional work would need to be done in order to rely on the JSON MISP taxonomy format.
+The 34+ vocabularies in MISP taxonomies showed some alignments or overlap. There are many ontology and vocabulary matching tools relying on user feedback or not. The current cyber security taxonomies were not evaluated with existing ontology matcher tools. The current MISP taxonomy could be evaluated with the existing matcher tools. Additional work would need to be done in order to rely on the JSON MISP taxonomy format.
 
 Some work has been done in alignment with the new [common name mapping in misp-taxonomy](https://github.com/MISP/misp-taxonomies/blob/master/mapping/mapping.json).
 

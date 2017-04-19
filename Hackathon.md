@@ -2,22 +2,22 @@
 
 ![](https://github.com/MISP/MISP/blob/2.4/INSTALL/logos/hackathon.png)
 
-The Wed, December 7, 2016, a MISP hackathon (2nd MISP hackathon) will take place in Zurich (at SWITCH-CERT) and also remotely. It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing software in order to improve it and make an even better tool.
+The Wed, February 8, 2017, a MISP hackathon (3nd MISP hackathon) will take place in Luxembourg (at hackerspace.lu) and also remotely. It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing software in order to improve it and make an even better tool.
 
 ## Practical details
 
-The hackathon will take place the 7th December 2016 from 09:00 until 18:00. An Etherpad is available during the event to track the tasks and work during the hackathon.
+The hackathon will take place the 8th February 2017 from 09:00 until 18:00. An Etherpad is available during the event to track the tasks and work during the hackathon.
 
 ### If you physically come at the hackathon
 
-If you are physically present [please register](https://www.eventbrite.com/e/misp-hackathon-swiss-edition-tickets-28355955426).
+If you are physically present [please register](https://www.eventbrite.com/e/misp-hackathon-3-tickets-30488596212).
 
 Physical location:
 ~~~~
-SWITCH-CERT
-Werdstrasse 2
-8004 Zürich
-Switzerland 
+Level2
+87, route de Thionville
+L-2611 Luxembourg
+Luxembourg
 ~~~~
 
 ### If you are remotely participating to the hackathon
@@ -31,6 +31,9 @@ session available during the event to track down the tasks, works and open ideas
 
 * Taking a look at the [open issues](https://github.com/MISP/MISP/issues) and pick one or more to work on.
 * Review [current open issues](https://github.com/MISP/MISP/issues).
+* Converting [TIQ-test](https://github.com/mlsecproject/tiq-test) into Python and review this can be integrated in the feed system.
+* Improving auto-misp / automating the installation of MISP under Ubuntu 16.04
+* Improving the correlation graphing of MISP (add Tags / Galaxies)
 
 #### misp-taxonomies
 
@@ -46,6 +49,7 @@ session available during the event to track down the tasks, works and open ideas
 * Add more threat actors in [threat-actors.json](https://github.com/MISP/misp-galaxy/blob/master/clusters/threat-actors.json) or tools used by adversaries in [tools.json
 ](https://github.com/MISP/misp-galaxy/blob/master/clusters/tools.json)
 * Review the current STIX vocabulary in use in misp-galaxy. Any missing? 
+* Add more adversary models or other models that could be used.
 
 ### misp-objects
 
@@ -71,6 +75,7 @@ session available during the event to track down the tasks, works and open ideas
 * Creating a new Internet-Draft for the current MISP modules communication protocol.
 * Creating a new Internet-Draft for the current MISP galaxy data format. (as the first release should be done before the hackathon)
 * Review existing Internet-Draft for errors.
+* Creating a new Internet-Draft for the MISP digital signature (based on the current PyMISP implementation).
 
 #### PyMISP
 
@@ -92,3 +97,7 @@ session available during the event to track down the tasks, works and open ideas
 The 4th August 2016, a MISP hackathon will take place in Luxembourg (at the local hackerspace) and also remotely.
 It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing
 software in order to improve it and make an even better tool.
+
+## (2nd) MISP Hackathon 2016 - 7th December
+
+The Wed, December 7, 2016, a MISP hackathon (2nd MISP hackathon) will take place in Zurich (at SWITCH-CERT) and also remotely. It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing software in order to improve it and make an even better tool.

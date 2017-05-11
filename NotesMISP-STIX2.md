@@ -85,4 +85,8 @@ Label (`report-label-ov`) can include a misp type in addition. Multiple report-l
 import without knowing the MISP event label. Another issue is the vague interpretation of the labels field. Maybe a custom misp:type="event" could help?
 Especially to ensure importing back the STIX export into MISP?
 
+# Open Discussions with OASIS CTI
 
+## Event proposal
+
+- [Event proposal for STIX 2](https://www.misp.software/Eventproposal-STIX2.1-1.pdf)

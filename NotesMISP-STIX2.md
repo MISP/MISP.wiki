@@ -90,3 +90,4 @@ Especially to ensure importing back the STIX export into MISP?
 ## Event proposal
 
 - [Event proposal for STIX 2](https://www.misp.software/Eventproposal-STIX2.1-1.pdf)
+- Following a discussion with OASIS CTI (moving event to existing report) [Report updates proposal](https://www.misp.software/STIX2.1Reportproposal.pdf)

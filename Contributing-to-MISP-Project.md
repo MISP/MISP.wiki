@@ -51,4 +51,9 @@ Fork the project, update or create galaxy or clusters and make a pull-request.
 
 We strongly recommend to validate the JSON file using [jq](https://github.com/MISP/misp-galaxy/blob/master/jq_all_the_things.sh) before doing a pull-request. We also strongly recommend to run [the validator](https://github.com/MISP/misp-galaxy/blob/master/validate_all.sh) to check if the JSON validates the schema.
 
+## Building software compatible with MISP formats and improving MISP formats
 
+[MISP formats](https://github.com/MISP/misp-rfc) are open and free standards. We strongly invite software developers to use the native MISP format for exchanging threat intelligence and support information sharing/analysis. The MISP formats are simple JSON format implemented in various software including the MISP core application along with various libraries like [PyMISP](https://github.com/MISP/PyMISP).
+
+If you want to contribute to the MISP formats (which is actively based on the MISP core implementation), feel free to open issue on [misp-rfc](https://github.com/MISP/misp-rfc).
+  

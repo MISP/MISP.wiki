@@ -14,6 +14,25 @@ The MISP roadmap is really based on the user communities (e.g. private communiti
  
 ## MISP core
 
+If you want to contribute to the [MISP core](https://github.com/MISP/MISP) project:
+
+- First fork the [MISP core project](https://github.com/MISP/MISP)
+- Branch from 2.4 (2.4 branch is the main branch of development in MISP) `git checkout 2.4`
+- Then create a branch for your contribution (bug fixes, enhancement, new features) like `git checkout -b fix-glossy-user-interface`
+- Work on your fix or feature (only work on that, avoid committing any debug functionalities, testing or unused code)
+- Commit (and PGP sign if have a PGP key) your fix or feature with a meaningful commit message as recommended in [A Note About Git Commit Messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
+- MISP uses [gitchangelog](https://github.com/vaab/gitchangelog/blob/master/src/gitchangelog/gitchangelog.rc.reference) to generate changelog, so it's recommended to use `new:` for new features, `fix:` when it's a bug-fix or `chg` when it's re-factoring or clean-up..
+- Push and then pull-request via the GitHub interface.
+
+If you never did a pull-request, there is [The beginner's guide to contributing to a GitHub project](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
+
+Some recommendations to get your PR merged quickly:
+
+- Small gradual changes are preferred over big and complex changes.
+- If the changes require some documentation changes, a pull-request on [misp-book](https://github.com/MISP/misp-book) is strongly recommended.
+- If the commit message contain all the information regarding the changes, it's easier for the maintainer to do the review.
+- Avoid committing sensitive information, debugging code or unrelated code in the PR.
+
 ## MISP taxonomies
 
 If you cannot find an existing taxonomy fitting your needs, you can extend an existing one (especially the ones originated from the MISP project) or create a new one.

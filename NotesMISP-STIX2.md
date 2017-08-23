@@ -89,5 +89,6 @@ Especially to ensure importing back the STIX export into MISP?
 
 ## Event proposal
 
-- [Event proposal for STIX 2](https://www.misp.software/Eventproposal-STIX2.1-1.pdf)
-- Following a discussion with OASIS CTI (moving event to existing report) [Report updates proposal](https://www.misp.software/STIX2.1Reportproposal.pdf)
+- [Event proposal for STIX 2](https://www.misp.software/Eventproposal-STIX2.1-1.pdf) (REJECTED)
+- Following a discussion with OASIS CTI (moving event to existing report) [Report updates proposal](https://www.misp.software/STIX2.1Reportproposal.pdf) (REJECTED)
+- [Generic event proposal for STIX 2.1](https://www.misp-project.org/generic-event-proposal-STIX-2.1.pdf)

@@ -103,6 +103,6 @@ Especially to ensure importing back the STIX export into MISP?
 # Things to handle
 
 - Tags
-- Attribute types 'link', 'text', 'comment' and 'other'
+- Attribute types "link", "text", "comment" and "other"
 - Related events
-- Galaxy type 'microsoft-activity-group'
+- Galaxy type "microsoft-activity-group"

@@ -99,3 +99,10 @@ Especially to ensure importing back the STIX export into MISP?
 
 - For the first versions of STIX 2 export, a lot of attributes will probably be classified as indicators (except for non-indicators !) before a more precise classification is found
 - Confidence levels should be included in STIX 2.1
+
+# Things to handle
+
+- Tags
+- Attribute types 'link', 'text', 'comment' and 'other'
+- Related events
+- Galaxy type 'microsoft-activity-group'

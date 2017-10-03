@@ -95,6 +95,11 @@ Especially to ensure importing back the STIX export into MISP?
 
 # Mapping
 
+As a first try:
+- Non-indicators attributes: some of them can be classified as "Observed Data", the others need to be classified (also see the last section "Things to handle")
+- The other attributes => ~ indicators
+- Some galaxy objects are are also matching with STIX Objects
+
 # Discussions about events, attributes, classification, and so on
 
 - For the first versions of STIX 2 export, a lot of attributes will probably be classified as indicators (except for non-indicators !) before a more precise classification is found

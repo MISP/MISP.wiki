@@ -111,4 +111,4 @@ As a first try:
 - Attribute types "link", "text", "comment" and "other"
 - Related events
 - Galaxy type "microsoft-activity-group"
-- With galaxies, does it make more sense to pick the galaxy's uuid as SDO's id, or the galaxy-cluster's uuid ?
+- Galaxies in general

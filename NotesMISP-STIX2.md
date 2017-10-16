@@ -109,4 +109,5 @@ Especially to ensure importing back the STIX export into MISP?
 
 - Attribute types "text", "comment" and "other" (=> waiting for the SDO 'Note' to be added)
 - Related events
+- "Object" inside MISP event
 - Some Galaxy types ("microsoft-activity-group" for instance)

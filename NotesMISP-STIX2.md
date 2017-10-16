@@ -95,20 +95,18 @@ Especially to ensure importing back the STIX export into MISP?
 
 # Mapping
 
-As a first try:
-- Non-indicators attributes: some of them can be classified as "Observed Data", the others need to be classified (also see the last section "Things to handle")
-- The other attributes => ~ indicators
+- 'to_ids' flag set to "True" => Indicator
+- Observed Data otherwise
+- Vulnerability type matching with the Vulnerability SDO
 - Some galaxy objects are also matching with STIX Objects
 
 # Discussions about events, attributes, classification, and so on
 
-- For the first versions of STIX 2 export, a lot of attributes will probably be classified as indicators (except for non-indicators !) before a more precise classification is found
 - Confidence levels should be included in STIX 2.1
+- Some Galaxies types are tricky to classify with the existing SDOs
 
 # Things to handle
 
-- Tags
-- Attribute types "link", "text", "comment" and "other"
+- Attribute types "text", "comment" and "other" (=> waiting for the SDO 'Note' to be added)
 - Related events
-- Galaxy type "microsoft-activity-group"
-- Galaxies in general
+- Some Galaxy types ("microsoft-activity-group" for instance)

@@ -109,5 +109,16 @@ Especially to ensure importing back the STIX export into MISP?
 
 - Attribute types "text", "comment" and "other" (=> waiting for the SDO 'Note' to be added)
 - Related events
-- "Object" inside MISP event
 - Some Galaxy types ("microsoft-activity-group" for instance)
+
+# Osint feed export issues
+
+(MISP events)
+- 1128, 1813, 2202, 4625: Attributes duplicated (--> rejected by PyMISP)
+- 7844: Attribute Tag duplicated (--> rejected by PyMISP)
+- 9084, 9229, 9230, 9257, 9314, 9369: 'object_relation' field missing in Objects in Osint Feed events (--> rejected by PyMISP)
+- 9301, 9375, 9387, 9391, 9499: 'object_relation' missing in Objects & Attributes duplicated (same as previous issues)
+
+- 4956, 4957, 4964, 4965, 4966, 4973, 4975, 4976, 4983, 4984, 4990, 4996: No attribute in MISP (--> not accepted by STIX2)
+- 5885: Error related to the Stix2 requirement regarding email address display-names that cannot be defined without email address values
+- 6245: Stix2 registry keys should be of type WindowsRegistryValueType (--> STIX2 does not accept keys beside WindowsRegistryValueType)

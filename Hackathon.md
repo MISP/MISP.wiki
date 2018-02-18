@@ -4,6 +4,8 @@
 
 It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing software in order to improve it and make an even better tool.
 
+The Open Source Security Software Hackathon is back. Third edition - 26 March 2018
+
 ## Practical details
 
 An Etherpad is available during the event to track the tasks and work during the hackathon.
@@ -32,29 +34,42 @@ session available during the event to track down the tasks, works and open ideas
 * Taking a look at the [open issues](https://github.com/MISP/MISP/issues) and pick one or more to work on.
 * Review [current open issues](https://github.com/MISP/MISP/issues).
 * Converting [TIQ-test](https://github.com/mlsecproject/tiq-test) into Python and review this can be integrated in the feed system.
-* Improving auto-misp / automating the installation of MISP under Ubuntu 16.04
 * Improving the correlation graphing of MISP (add Tags / Galaxies)
+* Improve the automation scripts [vagrant](https://github.com/MISP/misp-vagrant) or [packer](https://github.com/MISP/misp-packer) to include other open-source software (like viper.li).
+* Improve the modules interface to support MISP objects.
+* Improve the new ssdeep correlation to support other fuzzy hashing algorithms like TLSH or other.
+* Add translation to the MISP UI (check the current PO files).
+* Review the STIX 1.1/2.0 export and import. Find OSINT STIX samples to test the current mapping and ensure it's consistent in MISP.
+
 
 #### misp-taxonomies
 
 * Contribute a new taxonomy in the [misp-taxonomies](https://github.com/MISP/misp-taxonomies).
+* Improve the [mapping](https://github.com/MISP/misp-taxonomies/blob/master/mapping/mapping.json) of taxonomies especially in the model of kill-chain or cyber-threat-framework. Check [slide 8](https://www.dni.gov/files/ODNI/documents/features/A_Common_Cyber_Threat_Framework_Overview.pdf) on the cyber-threat-framework for the potential mapping. 
 * Improve an existing taxonomy.
 * Create a tool to edit or update easily MISP taxonomies.
 * Visualize existing taxonomies and/or usage statistics (cf. MISP API to get statistics).
 * Update documentation about taxonomies and good practises.
 * Create a tool to export MISP json taxonomy to [JSON-LD](https://www.w3.org/TR/json-ld/) grammar format. A specific machine tag format might be needed in JSON-LD to support generic machine tags format.
+* Make article or blog post on how to use the taxonomies efficiently (e.g. using OSINT reports as example).
 
 #### misp-galaxy
 
 * Add more threat actors in [threat-actors.json](https://github.com/MISP/misp-galaxy/blob/master/clusters/threat-actors.json) or tools used by adversaries in [tools.json
 ](https://github.com/MISP/misp-galaxy/blob/master/clusters/tools.json)
-* Review the current STIX vocabulary in use in misp-galaxy. Any missing? 
 * Add more adversary models or other models that could be used.
+* Review the existing misp-galaxy clusters.
 
 ### misp-objects
 
 * Add more [misp-objects](https://github.com/MISP/misp-objects).
-* Review current MISP objects versus the use-cases in CyBOX objects.
+* Add misp-objects for Android malware and binaries (based on LIEF export).
+* Add objects to support new models of information sharing (e.g. cars information, smart-card, RFID information, passports, telemetry, ...).
+
+### misp-warninglists
+
+* Review the existing warninglists.
+* Add new warninglists.
  
 #### misp-modules
 
@@ -62,7 +77,6 @@ session available during the event to track down the tasks, works and open ideas
 * LDAP modules expansion.
 * Improve documentation.
 * Extend [misp-modules](https://github.com/MISP/misp-modules) services with authentication to provide remotely accessible services to other MISPs.
-* Include [cti-toolkit](https://github.com/MISP/cti-toolkit) (CERT Australia Cyber Threat Intelligence (CTI) Toolkit) as a [misp-modules](https://github.com/MISP/misp-modules) to ease the integration of TAXII services and STIX.
 
 #### misp-book and documentation
 
@@ -73,7 +87,6 @@ session available during the event to track down the tasks, works and open ideas
 #### [misp-rfc](https://github.com/MISP/misp-rfc)
 
 * Creating a new Internet-Draft for the current MISP modules communication protocol.
-* Creating a new Internet-Draft for the current MISP galaxy data format. (as the first release should be done before the hackathon)
 * Review existing Internet-Draft for errors.
 * Creating a new Internet-Draft for the MISP digital signature (based on the current PyMISP implementation).
 

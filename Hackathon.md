@@ -101,3 +101,7 @@ software in order to improve it and make an even better tool.
 ## (2nd) MISP Hackathon 2016 - 7th December
 
 The Wed, December 7, 2016, a MISP hackathon (2nd MISP hackathon) will take place in Zurich (at SWITCH-CERT) and also remotely. It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing software in order to improve it and make an even better tool.
+
+## The Open Source Security Software Hackathon is back. Third edition - 26 March 2018
+
+The hack.lu team organizes the third Open Source Security Software Hackathon conference on Monday 26 March 2018. MISP team will be there. Registration and information [there](https://www.eventbrite.com/e/open-source-security-software-hackathon-3rd-edition-tickets-42862264186). The hackathon will be local and remote. Local in Luxembourg and Japan and also remote.

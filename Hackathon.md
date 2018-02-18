@@ -1,22 +1,22 @@
-## MISP Hackathon 2016
+## MISP Hackathon(s)
 
 ![](https://github.com/MISP/MISP/blob/2.4/INSTALL/logos/hackathon.png)
 
-The Wed, February 8, 2017, a MISP hackathon (3nd MISP hackathon) will take place in Luxembourg (at hackerspace.lu) and also remotely. It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing software in order to improve it and make an even better tool.
+It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing software in order to improve it and make an even better tool.
 
 ## Practical details
 
-The hackathon will take place the 8th February 2017 from 09:00 until 18:00. An Etherpad is available during the event to track the tasks and work during the hackathon.
+An Etherpad is available during the event to track the tasks and work during the hackathon.
 
 ### If you physically come at the hackathon
 
-If you are physically present [please register](https://www.eventbrite.com/e/misp-hackathon-3-tickets-30488596212).
+If you are physically present [please register](https://www.eventbrite.com/e/open-source-security-software-hackathon-3rd-edition-tickets-42862264186).
 
 Physical location:
 ~~~~
-Level2
-87, route de Thionville
-L-2611 Luxembourg
+CIRCL - Computer Incident Response Center Luxembourg
+16 Boulevard d'Avranches
+1160 Luxembourg
 Luxembourg
 ~~~~
 

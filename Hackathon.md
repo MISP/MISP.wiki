@@ -34,12 +34,16 @@ session available during the event to track down the tasks, works and open ideas
 * Taking a look at the [open issues](https://github.com/MISP/MISP/issues) and pick one or more to work on.
 * Review [current open issues](https://github.com/MISP/MISP/issues).
 * Converting [TIQ-test](https://github.com/mlsecproject/tiq-test) into Python and review this can be integrated in the feed system.
-* Improving the correlation graphing of MISP (add Tags / Galaxies)
 * Improve the automation scripts [vagrant](https://github.com/MISP/misp-vagrant) or [packer](https://github.com/MISP/misp-packer) to include other open-source software (like viper.li).
 * Improve the modules interface to support MISP objects.
 * Improve the new ssdeep correlation to support other fuzzy hashing algorithms like TLSH or other.
 * Add translation to the MISP UI (check the current PO files).
 * Review the STIX 1.1/2.0 export and import. Find OSINT STIX samples to test the current mapping and ensure it's consistent in MISP.
+* CSS cleanup
+* Javascript library cleanup
+* UI refactor / move to Bootstrap 4
+* Additional dashboard widgets for the built in dashboard
+* Testing all the feeds / adding / removing
 
 
 #### misp-taxonomies

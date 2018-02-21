@@ -56,7 +56,7 @@ session available during the event to track down the tasks, works and open ideas
 * Update documentation about taxonomies and good practises.
 * Create a tool to export MISP json taxonomy to [JSON-LD](https://www.w3.org/TR/json-ld/) grammar format. A specific machine tag format might be needed in JSON-LD to support generic machine tags format.
 * Make article or blog post on how to use the taxonomies efficiently (e.g. using OSINT reports as example).
-* compatibility with MITRE ATT@CK
+* compatibility with MITRE ATT@CK (What about the existing MITRE ATT@CK in MISP galaxy?)
 
 #### misp-galaxy
 

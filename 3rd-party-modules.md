@@ -16,7 +16,7 @@
 # CSS:
 * [X] vis.css - **Assuming the file has been updated with the javascript**
 * [ ] cal-heatmap.css - See **cal-heatmap.js**
-* [X] boostrap.css - See **bootstrap.js**
+* [ ] boostrap.css - See **bootstrap.js**
 * [X] famfamfam-flags.css - http://www.famfamfam.com/lab/icons/flags/
 * [X] cake-generic.css - Old but working
 * [ ] jquery-ui.css - See **jquery-ui.js**

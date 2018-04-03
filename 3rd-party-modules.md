@@ -10,7 +10,7 @@
 * [ ] **bootstrap.js** - In-use: **v2.3.2** / Current: **4** - https://getbootstrap.com/ 
 * [X] **bootstrap-typehead.js** - https://github.com/bassjobsen/Bootstrap-3-Typeahead#bootstrap-4
 * [ ] **bootstrap-timepicker.js** - **Abandonned?** Unable to get the version. - https://github.com/jdewit/bootstrap-timepicker
-* [ ] **bootstrap-datepicker.js** - Bootstrat3 only, seems **abandoned** / 2y old
+* [ ] **bootstrap-datepicker.js** - In-use: **1.5.1* / Current: **1.8.0** - https://github.com/uxsolutions/bootstrap-datepicker
 * [ ] **bootstrap-colorpicker.js** - Unable to find the verison, **project still active** - https://github.com/farbelous/bootstrap-colorpicker
 
 # CSS:

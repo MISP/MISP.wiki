@@ -4,7 +4,7 @@
 # JavaScript
 * [X] **vis.js** - In-use: **4.20.1** - https://github.com/almende/vis
 * [ ] **jquery.js** - In-use: **2.2.4** / Current: **3.3.1** - https://jquery.com/
-* [ ] **jquery-ui.js** - In-use: **v1.11** / Current: **1.12** - https://jqueryui.com/
+* [ ] **jquery-ui.js** - In-use: **v1.11** / Current: **1.12.1** - https://jqueryui.com/
 * [ ] **d3.js** - In-use: **v3.5.17** / Current: **5.0.0** - https://d3js.org/
 * [ ] **cal-heatmap.js** - In-use: **v3.6.0** / Current: **3.6.2** - https://github.com/wa0x6e/cal-heatmap
 * [ ] **bootstrap.js** - In-use: **v2.3.2** / Current: **4** - https://getbootstrap.com/ 

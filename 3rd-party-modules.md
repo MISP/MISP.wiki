@@ -9,9 +9,9 @@
 * [ ] **cal-heatmap.js** - In-use: **v3.6.0** / Current: **3.6.2** - https://github.com/wa0x6e/cal-heatmap
 * [ ] **bootstrap.js** - In-use: **v2.3.2** / Current: **4** - https://getbootstrap.com/ 
 * [X] **bootstrap-typehead.js** - https://github.com/bassjobsen/Bootstrap-3-Typeahead#bootstrap-4
-* [ ] **bootstrap-timepicker.js** - **Abandonned?** Unable to get the version. - https://github.com/jdewit/bootstrap-timepicker
+* [ ] **bootstrap-timepicker.js** - In-use: **0.3.0** (last version compatible with bootstrap 2) / Current: **v0.5.2** - https://github.com/jdewit/bootstrap-timepicker
 * [ ] **bootstrap-datepicker.js** - In-use: **1.5.1** / Current: **1.8.0** - https://github.com/uxsolutions/bootstrap-datepicker
-* [ ] **bootstrap-colorpicker.js** - Unable to find the verison, **project still active** - https://github.com/farbelous/bootstrap-colorpicker
+* [ ] **bootstrap-colorpicker.js** - In-use: **2.0.0** / Current: **2.5.0** (pre-release of **3.0.0**) - https://github.com/farbelous/bootstrap-colorpicker
 
 # CSS:
 * [X] vis.css - **Assuming the file has been updated with the javascript**

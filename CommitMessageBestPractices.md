@@ -22,7 +22,7 @@ It's mainly following [gitchangelog](https://github.com/vaab/gitchangelog) defau
 - `[stix 1 import]`
 - `[stix 2 import]`
 - `[stix 1 export]`
-- `[stix 2 export]
+- `[stix 2 export]`
 - `[misp-modules]`
 - `[validation]`
 - `[ACL]`

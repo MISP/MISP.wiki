@@ -6,6 +6,8 @@ The overall format is the following for the first line.
 
 It's mainly following [gitchangelog](https://github.com/vaab/gitchangelog) default configuration to ensure generation of readable ChangeLog (which are published on [http://www.misp-project.org/Changelog.txt](http://www.misp-project.org/Changelog.txt))
 
+and followed by a space then a complete description of the changes (as optional).
+
 ## Action
 
 - `chg` is for refactor, small improvement, cosmetic changes...

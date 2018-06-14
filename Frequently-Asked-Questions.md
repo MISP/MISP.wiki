@@ -27,9 +27,15 @@ the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users
    (Taken from http://www.vanimpe.eu/2015/05/31/getting-started-misp-malware-information-sharing-platform-threat-sharing-part-3/)
 2. How can I restart the workers?
 
+    The workers can be restarted from the web interface: 
+    
+    administration -> server settings -> workers -> restart all
+
+    You can also follow the manual process below.
+
     If you are on Ubuntu / Debian based systems:
     ```
-    su www-data -c ''bash /var/www/MISP/app/Console/worker/start.sh''
+    sudo su -l www-data -s /bin/bash -c "bash /var/www/MISP/app/Console/worker/start.sh"
     ```
 
     If you are on RHEL / Fedora based systems:

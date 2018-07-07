@@ -4,7 +4,7 @@
 
 It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing software in order to improve it and make an even better tool.
 
-The Open Source Security Software Hackathon is back. Third edition - 26 March 2018
+The Open Source Security Software Hackathon is back. Fourth edition - 7-9 August 2018
 
 ## Practical details
 
@@ -12,7 +12,9 @@ An Etherpad is available during the event to track the tasks and work during the
 
 ### If you physically come at the hackathon
 
-If you are physically present [please register](https://www.eventbrite.com/e/open-source-security-software-hackathon-3rd-edition-tickets-42862264186).
+If you are physically present [please register (Luxembourg)](https://en.xing-events.com/PXXOBTQ.html).
+
+For more information about the [summer hackathon](https://www.circl.lu/pub/summer-hackathon/).
 
 Physical location:
 ~~~~
@@ -56,7 +58,6 @@ session available during the event to track down the tasks, works and open ideas
 * Update documentation about taxonomies and good practises.
 * Create a tool to export MISP json taxonomy to [JSON-LD](https://www.w3.org/TR/json-ld/) grammar format. A specific machine tag format might be needed in JSON-LD to support generic machine tags format.
 * Make article or blog post on how to use the taxonomies efficiently (e.g. using OSINT reports as example).
-* compatibility with MITRE ATT@CK (What about the existing MITRE ATT@CK in MISP galaxy?)
 
 #### misp-galaxy
 
@@ -69,12 +70,13 @@ session available during the event to track down the tasks, works and open ideas
 
 * Add more [misp-objects](https://github.com/MISP/misp-objects).
 * Add misp-objects for Android malware and binaries (based on LIEF export).
-* Add objects to support new models of information sharing (e.g. cars information, smart-card, RFID information, passports, telemetry, ...).
+* Add objects to support new models of information sharing (e.g. cars information, smart-card, RFID information, passports, physical security, telemetry, ...).
 
 ### misp-warninglists
 
 * Review the existing warninglists.
 * Add new warninglists.
+* Generate false-positive automatically from empty files with just headers (libmagic?).
  
 #### misp-modules
 
@@ -87,11 +89,12 @@ session available during the event to track down the tasks, works and open ideas
 
 * Fix the misp-book for version 2.4 including screen-shots.
 * Including a specific section about the MISP JSON format.
-* Improving the MISP project (removing the EURO coin ;-) website to also include a description of all the MISP formats, modules and tools. 
+* Improving the [MISP project website](https://github.com/MISP/misp-website).
 
 #### [misp-rfc](https://github.com/MISP/misp-rfc)
 
 * Creating a new Internet-Draft for the current MISP modules communication protocol.
+* Creating a new Internet-Draft and JSON Schema for the ZMQ format of MISP pub-sub.
 * Review existing Internet-Draft for errors.
 * Creating a new Internet-Draft for the MISP digital signature (based on the current PyMISP implementation).
 

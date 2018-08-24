@@ -177,3 +177,12 @@ the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users
 12. Upgrading from MISP 2.4.65 to MISP 2.4.66 - Unable to merge due to the Composer file.
 
 In MISP 2.4.66, Composer is included by default to avoid the risk of downloading a rogue PHP Composer version (if the composer repository is compromised or MiTM are performed) via the download and php execution. But when upgrading (via a git pull), the git merge process might complain about the composer phar file still being there. You can safely remove that file and `git pull origin 2.4` again.
+
+
+13. Is there TAXII support? 
+
+A TAXII 1 implementation can be found at https://github.com/MISP/MISP-Taxii-Server . 
+This is mostly a TAXII server hooked up to MISP, meant to receive STIX files to its in box and uploading them to MISP.
+There is also an experimental feature to push MISP events to the TAXII server when they're published - that's in `scripts/push_published_to_taxii.py`. It seems to work, but may occasionally re-upload duplicate events to MISP.
+
+TAXII 2 support will be provided in the future once the specification, which is at time of writing in draft, reaches a stable form.

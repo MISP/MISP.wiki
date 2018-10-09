@@ -32,3 +32,5 @@ and followed by a space then a complete description of the changes (as optional)
 - `[Feed Caching]`
 - `[Distribution Graph]`
 - `[doc]`
+- `[tools]`
+- `[config]`

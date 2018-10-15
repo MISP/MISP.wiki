@@ -16,7 +16,7 @@ and followed by a space then a complete description of the changes (as optional)
 
 ## Namespaces
 
-name of namespace|usage
+name_of_namespace|usage
 -----------------|-----
 `[misp-galaxy]`| Changes or creations of MISP [galaxies](https://www.misp-project.org/galaxy.html)
 `[misp-taxonomy]`| Changes or creations of MISP [taxonomies](https://www.misp-project.org/taxonomies.html)

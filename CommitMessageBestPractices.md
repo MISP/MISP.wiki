@@ -31,6 +31,7 @@ and followed by a space then a complete description of the changes (as optional)
 - `[Export]`
 - `[Feed Caching]`
 - `[Distribution Graph]`
+- `[i18n`
 - `[doc]`
 - `[tools]`
 - `[config]`

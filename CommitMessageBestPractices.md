@@ -23,17 +23,18 @@ name_of_namespace|usage
 `[misp-noticelist]`| Changes or creations of MISP [noticelists](https://www.circl.lu/doc/misp/noticelists/)
 `[misp-warninglists]`| Changes or creations of MISP [warninglists](https://www.circl.lu/doc/misp/warninglists/)
 `[misp-object]`| Changes or creations of MISP [objects](https://www.misp-project.org/objects.html)
-`[stix 1 import]`|
-`[stix 2 import]`|
-`[stix 1 export]`|
-`[stix 2 export]`|
+`[stix 1 import]`| Changes or creations to the Stix 1 import functionalities.
+`[stix 2 import]`| Changes or creations to the Stix 2 import functionalities.
+`[stix 1 export]`| Changes or creations to the Stix 1 export functionalities.
+`[stix 2 export]`| Changes or creations to the Stix 2 export functionalities.
 `[misp-modules]`| Changes or creations of MISP [modules](https://www.circl.lu/doc/misp/modules/)
 `[validation]`|
-`[ACL]`|
-`[Export]`|
-`[Feed Caching]`|
+`[ACL]`| Changes or creations to the access control list mechanisms.
+`[Export]`| Changes or creations to the generic export modules.
+`[Feed Caching]`| Changes or creations to the feed cache mechanisms
 `[Distribution Graph]`|
 `[i18n`| Changes or additions to the i18n efforts of the MISP project (new translations etc.)
 `[doc]`| Changes or additions to the documentation efforts of MISP. Can be used for comments.
 `[tools]`| Changes or creations of any MISP related tools
 `[config]`| Changes or additions that touch on the configuration of MISP. Can be used to changed defaults.
+`[diag]`| Changes or additions that are related to the MISP diagnostics page.

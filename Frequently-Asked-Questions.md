@@ -186,3 +186,7 @@ This is mostly a TAXII server hooked up to MISP, meant to receive STIX files to 
 There is also an experimental feature to push MISP events to the TAXII server when they're published - that's in `scripts/push_published_to_taxii.py`. It seems to work, but may occasionally re-upload duplicate events to MISP.
 
 TAXII 2 support will be provided in the future once the specification, which is at time of writing in draft, reaches a stable form.
+
+14. Wipe MISP data - Remove all data
+
+If you need to start from scratch with your MISP database and remove all data you can use the [`misp-wipe`](https://github.com/MISP/MISP/tree/2.4/tools/misp-wipe)  script provided in the `tools/` folder.

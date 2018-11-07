@@ -12,7 +12,7 @@ the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users
 
     From a hardware perspective, MISP's requirements are quite humble, a webserver with 2+ cores and 8-16 GB of memory should be plenty, though more is always better of course. A lot of it depends on the data set and the number of users you are dealing with. 
 
-    For software we recommend a standard LAMP stack on top of Ubuntu 18.04. For details on the exact dependencies please refer to the installation guide (https://github.com/MISP/MISP/blob/2.4/INSTALL/INSTALL.ubuntu1804.txt) as well as the requirements for the MISP modules (https://github.com/MISP/misp-modules/blob/master/REQUIREMENTS). 
+    For software we recommend a standard LAMP stack on top of Ubuntu 18.04. For details on the exact dependencies please refer to the installation guide (https://github.com/MISP/MISP/blob/2.4/docs/INSTALL.ubuntu1804.md) as well as the requirements for the MISP modules (https://github.com/MISP/misp-modules/blob/master/REQUIREMENTS). 
 
 ***
 # Specific questions

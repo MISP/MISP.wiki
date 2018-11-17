@@ -46,7 +46,7 @@ During a [Hackathon](https://hackathon.hack.lu) a small tool called [MISP-Sizer]
     ```
 3. How can I redirect HTTP to HTTPs?
 
-    ```
+```
 <VirtualHost *:80>
         ServerAdmin misp@misp.misp
         ServerName misp.misp.misp
@@ -83,7 +83,7 @@ During a [Hackathon](https://hackathon.hack.lu) a small tool called [MISP-Sizer]
         CustomLog /var/log/apache2/misp.local_access.log combined
         ServerSignature Off
 </VirtualHost>
-    ```
+```
    (Taken from http://www.vanimpe.eu/2015/05/31/getting-started-misp-malware-information-sharing-platform-threat-sharing-part-3/)
 
 4. How can I define the default sharing level?

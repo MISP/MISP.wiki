@@ -1,8 +1,7 @@
-
 # How to represent MISP categories in STIX 2 (contextual categories)?
 
-kill_chain_phases can be used to represent MISP categories. As this can be used in conjunction with
-existing one like 'lockheed-martin-cyber-kill-chain'.
+**kill_chain_phases** can be used to represent MISP categories. As this can be used in conjunction with
+existing ones like _lockheed-martin-cyber-kill-chain_.
 
 ~~~~
 "kill_chain_phases": [
@@ -17,12 +16,12 @@ existing one like 'lockheed-martin-cyber-kill-chain'.
 ],
 ~~~~
 
-Attribute level taxonomies like the lockheed-martin-cyber-kill-chain can be derivated from the attribute-level or event tagging
+Attribute level taxonomies like the _lockheed-martin-cyber-kill-chain_ can be derived from the attribute-level or event tagging
 where Lockheed Martin Cyber Kill Chain is used. This allows a bidirectional mapping of MISP events with STIX 2 format.
 
 MISP extended the interpretation of the kill chain phase to allow a versatile definition which allows to map existing MISP taxonomy
 into a kill_chain_phases vocabulary as is (e.g. kill-chain misp taxonomy). As the STIX 2 standard requires the use of
-lockheed-martin-cyber-kill-chain, a mapping of the misp taxonomy name should be defined in the STIX 2 generation library.
+_lockheed-martin-cyber-kill-chain_, a mapping of the misp taxonomy name should be defined in the STIX 2 generation library.
 
 OASIS CTI should reference a public repository of all known and existing kill_chain_phases to ensure common good practices.
 

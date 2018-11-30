@@ -121,3 +121,11 @@ Especially to ensure importing back the STIX export into MISP?
 - 4956, 4957, 4964, 4965, 4966, 4973, 4975, 4976, 4983, 4984, 4990, 4996: No attribute in MISP (--> not accepted by STIX2)
 - 5885: Error related to the Stix2 requirement regarding email address display-names that cannot be defined without email address values
 - 6245: Stix2 registry keys should be of type WindowsRegistryValueType (--> STIX2 does not accept keys beside WindowsRegistryValueType)
+
+
+
+
+
+Visualize directly IDs of all objects:
+
+cat {filename} | grep "id\"" | grep "\-" | grep -v "CVE" | cut -f2 -d: | sed -e "s/\"//g" | grep -v "CAPEC" | grep -v "CWE" | sed -e "s/,//g" | sed -e "s/ //g"

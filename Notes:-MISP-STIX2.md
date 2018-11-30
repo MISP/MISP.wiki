@@ -126,6 +126,6 @@ Especially to ensure importing back the STIX export into MISP?
 
 
 
-Visualize directly IDs of all objects:
+# Visualize directly all the objects id:
 
 cat {filename} | grep "id\"" | grep "\-" | grep -v "CVE" | cut -f2 -d: | sed -e "s/\"//g" | grep -v "CAPEC" | grep -v "CWE" | sed -e "s/,//g" | sed -e "s/ //g"

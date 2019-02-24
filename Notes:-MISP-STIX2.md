@@ -86,11 +86,12 @@ Especially to ensure importing back the STIX export into MISP?
 
 # Open Discussions with OASIS CTI
 
-## Event proposal
+## Proposals (SDO) made to OASIS CTI
 
 - [Event proposal for STIX 2](https://www.misp.software/Eventproposal-STIX2.1-1.pdf) (REJECTED)
 - Following a discussion with OASIS CTI (moving event to existing report) [Report updates proposal](https://www.misp.software/STIX2.1Reportproposal.pdf) (REJECTED)
 - [Generic event proposal for STIX 2.1](https://www.misp-project.org/generic-event-proposal-STIX-2.1.pdf)
+- Updated indicator SDO to extend with a pattern_language and pattern_version
 
 # Mapping
 

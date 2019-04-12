@@ -88,7 +88,7 @@ Especially to ensure importing back the STIX export into MISP?
 
 If the standard submodule update command fails fetching the latest cti-python-stix2 library version, it is probably because the original library is installed.
 
-The solution for this king of issue is simply to set the cti-python-stix2 submodule url to our forked repository one:
+The solution for this kind of issue is simply to set the cti-python-stix2 submodule url to our forked repository one:
 
 `cd ${your_path_to_misp}/cti-python-stix2`
 

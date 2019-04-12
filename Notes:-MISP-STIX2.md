@@ -84,6 +84,20 @@ Label (`report-label-ov`) can include a misp type in addition. Multiple report-l
 import without knowing the MISP event label. Another issue is the vague interpretation of the labels field. Maybe a custom misp:type="event" could help?
 Especially to ensure importing back the STIX export into MISP?
 
+# Get our forked STIX 2 python library
+
+If the standard submodule update command fails fetching the latest cti-python-stix2 library version, it is probably because the original library is installed. The solution for this king of issue is simply to set the cti-python-stix2 submodule url to our forked repository one:
+
+`cd ${your_path_to_misp}/cti-python-stix2`
+
+`git remote set-url origin https://github.com/MISP/cti-python-stix2`
+
+`git pull origin master`
+
+Then do not forget to update the python library:
+
+`${your_path_to_misp}/venv/bin/pip install -I .` (or alternatively `pip3 install -I .`)
+
 # Open Discussions with OASIS CTI
 
 ## Proposals (SDO) made to OASIS CTI

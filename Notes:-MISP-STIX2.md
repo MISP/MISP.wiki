@@ -98,7 +98,7 @@ The solution for this king of issue is simply to set the cti-python-stix2 submod
 
 Then do not forget to update the python library:
 
-`${your_path_to_misp}/venv/bin/pip install -I .` (or alternatively `pip3 install -I .`)
+`${your_path_to_misp}/venv/bin/pip install -I .` (or alternatively if it fails: `pip3 install -I .`)
 
 # Open Discussions with OASIS CTI
 

@@ -192,3 +192,28 @@ TAXII 2 support will be provided in the future once the specification, which is 
 14. Wipe MISP data - Remove all data
 
 If you need to start from scratch with your MISP database and remove all data you can use the [`misp-wipe`](https://github.com/MISP/MISP/tree/2.4/tools/misp-wipe)  script provided in the `tools/` folder.
+
+15. Constantly acknowledging my self-signed certificate drives me nuts
+
+You want to add it in 2 places: Your browser(s) and your OS.
+
+The following steps can be performed on the CLI to install the Certificate:
+
+```bash
+sudo mkdir -m 0755 /usr/local/share/ca-certificates/MISP
+sudo cp /etc/ssl/private/misp.local.crt /usr/local/share/ca-certificates/MISP
+sudo chmod 0644 /usr/local/share/ca-certificates/MISP/misp.local.crt
+sudo update-ca-certificates
+```
+
+For the Chrome Browser:
+
+1. Visit: "Advanced Settings" -> chrome://settings/?search=Manage+certificates
+2. Scroll down to: Manage Certificates (click)
+3. Select: "Authorities"
+4. Click: "Import"
+5. Browse to your .crt file and import it.
+6. On the next screen tick: "Trust this certificate for identifying websites"
+7. Done, enjoy the new gained quality of life
+
+Sources: [CLI](https://askubuntu.com/questions/645818/how-to-install-certificates-for-command-line) and [Chrome](https://origin-symwisedownload.symantec.com/resources/webguides/sslv/sslva_first_steps/Content/Topics/Configure/ssl_chrome_cert.htm)

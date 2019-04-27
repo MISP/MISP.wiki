@@ -33,6 +33,10 @@ __version__ = '2.4.x'
 
 * pypi update
 
+## misp-modules
+
+* Tag misp-modules with the same version as MISP core
+
 ## Website
 
 * Generate the Changelog.txt using [gitchangelog](https://pypi.python.org/pypi/gitchangelog) - assuming you have a directory with MISP core repository and the misp-website git repository at the same level
@@ -40,6 +44,9 @@ __version__ = '2.4.x'
 ~~~~
 cd MISP
 gitchangelog >../misp-website/Changelog.txt
+cd ..
+cd PyMISP
+gitchangelog >../misp-website/PyMISP-Changelog.txt
 ~~~~
 
 * Update the misp-website repo and update the websites (misp-project.org on github and misp.software)
@@ -51,3 +58,5 @@ rsync -v -rz --checksum  _site/ adulau@kb.quuxlabs.com:/home/adulau/website/misp
 rake2.0 -f Rakefile publish
 ~~~~
  
+* Create a blog post with the major changes in MISP project for the release
+* Create a GitHub release and include the blog post in the GitHub release (attached to the matching tag)

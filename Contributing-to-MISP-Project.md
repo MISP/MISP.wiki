@@ -24,7 +24,7 @@ If you want to contribute to the [MISP core](https://github.com/MISP/MISP) proje
 - MISP uses [gitchangelog](https://github.com/vaab/gitchangelog/blob/master/src/gitchangelog/gitchangelog.rc.reference) to generate changelog, so it's recommended to use `new:` for new features, `fix:` when it's a bug-fix or `chg` when it's re-factoring or clean-up..
 - Push and then open a pull-request via the GitHub interface.
 
-For changes in categories and types see https://github.com/MISP/MISP/wiki/Categories-&-Types-changes-CheckList.
+For changes in categories and types see [Categories-&-Types-changes-CheckList](https://github.com/MISP/MISP/wiki/Categories-&-Types-changes-CheckList).
 
 If you never did a pull-request, there is [The beginner's guide to contributing to a GitHub project](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
 

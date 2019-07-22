@@ -221,3 +221,16 @@ Note: Chrome might expect a [Subject Alternative Name](https://en.wikipedia.org/
 To allow insecure localhost connections enable this option: chrome://flags/#allow-insecure-localhost
 
 Sources: [CLI](https://askubuntu.com/questions/645818/how-to-install-certificates-for-command-line) and [Chrome](https://origin-symwisedownload.symantec.com/resources/webguides/sslv/sslva_first_steps/Content/Topics/Configure/ssl_chrome_cert.htm)/[Chrome insecure localhost](https://stackoverflow.com/questions/7580508/getting-chrome-to-accept-self-signed-localhost-certificate)
+
+15. How can I change the theme
+
+MISP uses [bootstrap.css](https://getbootstrap.com) the specific CSS file can be found on a typical MISP install at `/var/www/MISP/app/webroot/css/bootstrap.css`. 
+
+You can customize this for your own needs. There are also pre-made boostrap themes which you can use as-is or build upon. 
+
+Before making any changes, confirm the version of boostrap currenlty used by running `head -5 /var/www/MISP/app/webroot/css/bootstrap.css`. You can find themes on sites like [Bootswatch](https://bootswatch.com/2/). 
+
+To replace the current theme with a theme you found on bootsplash, run: `wget https://bootswatch.com/2/readable/bootstrap.css   -O /var/www/MISP/app/webroot/css/bootstrap.css` , replacing the URL as needed. 
+
+Some bootswatch themes applied on MISP: 
+![1](https://i.imgur.com/usONTLk.png) ![2](https://i.imgur.com/5XMjB7o.png) ![3](https://i.imgur.com/5gc57VU.png) ![4](https://i.imgur.com/4AJCPgf.png) ![5](https://i.imgur.com/JuMGm8U.png)  ![6](https://i.imgur.com/v1Wu6xW.png)

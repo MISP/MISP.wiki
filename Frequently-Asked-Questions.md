@@ -21,10 +21,9 @@ During a [Hackathon](https://hackathon.hack.lu) a small tool called [MISP-Sizer]
 ### 1. Can I configure MISP encrypted notification emails to contain more information in the subject?
 
 The setting MISP.extended_alert_subject allows you to have an extended subject. One word of warning though. If you’re using encryption : the subject will not be encrypted. Be aware that you might leak some sensitive information this way. Below is an example how the two subject types look like. First with the option disabled, then with the option enabled.
-    ```
+
     Event 7 - Low - TLP Amber
     Event 8 - OSINT - Dissecting  XXX... - Low - TLP Amber
-    ```
 
 (Taken from http://www.vanimpe.eu/2015/05/31/getting-started-misp-malware-information-sharing-platform-threat-sharing-part-3/)
 
@@ -38,15 +37,11 @@ You can also follow the manual process below.
 
 If you are on Ubuntu / Debian based systems:
 
-    ```
     sudo su -l www-data -s /bin/bash -c "bash /var/www/MISP/app/Console/worker/start.sh"
-    ```
 
 If you are on RHEL / Fedora based systems:
 
-    ```
     su -s /bin/bash apache -c 'bash /var/www/MISP/app/Console/worker/start.sh'
-    ```
 
 ### 3. How can I redirect HTTP to HTTPs?
 
@@ -95,12 +90,10 @@ If you are on RHEL / Fedora based systems:
 
 MISP allows you to define the group of people with whom you want to share your threat data. If you do not set it to your preferred default then it’s likely that at one given moment you’ll make an error and share your intel with the wrong group. Defining the sharing level is done with the setting default_event_distribution in the configuration file. There are three levels
 
-    ```
     0 : Your organisation only (default)
     1 : This community only
     2 : Connected communities
     3 : All communities
-    ```
 
 You can set a similar configuration setting for the attributes. The setting default_attribute_distribution has the same values as default_event_distribution. Additionally it has the value event which allows the attribute to get the setting from the event to which it belongs.
 
@@ -132,7 +125,6 @@ This is most likely due to the fact that MISP did not clean up expired sessions 
 
 and execute the following commands:
 
-   ```
    DROP cake_sessions;
    CREATE TABLE IF NOT EXISTS `cake_sessions` (
      `id` varchar(255) COLLATE utf8_bin NOT NULL DEFAULT '',
@@ -141,7 +133,6 @@ and execute the following commands:
      PRIMARY KEY (`id`),
      INDEX `expires` (`expires`)
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
-   ```
 
 After this everything should work and the session table will be trimmed each time a site admin loads a page.
 
@@ -169,9 +160,7 @@ location in MISP:
 
 - What is written in your job log?
 
-  ```
   https://<YOUR MISP URL>/jobs/index
-  ```   
 
 Have a look at: /var/www/MISP/app/tmp/logs and /var/log/apache2/misp
 
@@ -180,10 +169,10 @@ Have a look at: /var/www/MISP/app/tmp/logs and /var/log/apache2/misp
 We strongly recommend production-level MISP installation to rely on PHP session in Redis. As Redis is already part
 of a standard MISP setup, we recommend to enable the redis session handling. To configure the redis session handling in PHP, edit : 
 
-  ~~~
+~~~
   session.save_handler = redis
   session.save_path = "tcp://127.0.0.1:6379
-  ~~~
+~~~
 
 ### 12. Upgrading from MISP 2.4.65 to MISP 2.4.66 - Unable to merge due to the Composer file.
 

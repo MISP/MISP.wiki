@@ -1,18 +1,18 @@
 # General questions
 ### 1. Where can I get support?
 
-    If you have feature requests or you found a bug you can open a ticket on [MISP's github repository issues](https://github.com/MISP/MISP/issues).
+If you have feature requests or you found a bug you can open a ticket on [MISP's github repository issues](https://github.com/MISP/MISP/issues).
 
-    If you want to discuss about something related to MISP, want help from the community, etc... You have 
+If you want to discuss about something related to MISP, want help from the community, etc... You have 
 the [MISP Users mailing list](https://groups.google.com/forum/#!forum/misp-users) or the [MISP Gitter channel](https://gitter.im/MISP/MISP).
 
-    A number of companies are also offering custom development, consulting, and support around MISP, please check [the support page of the MISP Project website](http://www.misp-project.org/#support).
+A number of companies are also offering custom development, consulting, and support around MISP, please check [the support page of the MISP Project website](http://www.misp-project.org/#support).
 
 ### 2. What are the hardware requirements?
 
-    From a hardware perspective, MISP's requirements are quite humble, a web server with 2+ cores and 8-16 GB of memory should be plenty, though more is always better of course. A lot of it depends on the data set and the number of users you are dealing with. 
+From a hardware perspective, MISP's requirements are quite humble, a web server with 2+ cores and 8-16 GB of memory should be plenty, though more is always better of course. A lot of it depends on the data set and the number of users you are dealing with. 
 
-    For software we recommend a standard LAMP stack on top of Ubuntu 18.04. For details on the exact dependencies please refer to the [installation guide](https://github.com/MISP/MISP/blob/2.4/docs/INSTALL.ubuntu1804.md) as well as the [requirements for the MISP modules](https://github.com/MISP/misp-modules/blob/master/REQUIREMENTS). 
+For software we recommend a standard LAMP stack on top of Ubuntu 18.04. For details on the exact dependencies please refer to the [installation guide](https://github.com/MISP/MISP/blob/2.4/docs/INSTALL.ubuntu1804.md) as well as the [requirements for the MISP modules](https://github.com/MISP/misp-modules/blob/master/REQUIREMENTS). 
 
 During a [Hackathon](https://hackathon.hack.lu) a small tool called [MISP-Sizer](https://misp-project.org/MISP-sizer/) was conceived. It will give you a **very rough** idea on what requirements are if you have a bigger installation. [source-code is here](https://github.com/MISP/MISP-sizer)
 
@@ -20,30 +20,34 @@ During a [Hackathon](https://hackathon.hack.lu) a small tool called [MISP-Sizer]
 # Specific questions
 ### 1. Can I configure MISP encrypted notification emails to contain more information in the subject?
 
-   The setting MISP.extended_alert_subject allows you to have an extended subject. One word of warning though. If you’re using encryption : the subject will not be encrypted. Be aware that you might leak some sensitive information this way. Below is an example how the two subject types look like. First with the option disabled, then with the option enabled.
+The setting MISP.extended_alert_subject allows you to have an extended subject. One word of warning though. If you’re using encryption : the subject will not be encrypted. Be aware that you might leak some sensitive information this way. Below is an example how the two subject types look like. First with the option disabled, then with the option enabled.
     ```
     Event 7 - Low - TLP Amber
     Event 8 - OSINT - Dissecting  XXX... - Low - TLP Amber
     ```
 
-   (Taken from http://www.vanimpe.eu/2015/05/31/getting-started-misp-malware-information-sharing-platform-threat-sharing-part-3/)
+(Taken from http://www.vanimpe.eu/2015/05/31/getting-started-misp-malware-information-sharing-platform-threat-sharing-part-3/)
+
 ### 2. How can I restart the workers?
 
-    The workers can be restarted from the web interface: 
+The workers can be restarted from the web interface: 
     
     administration -> server settings -> workers -> restart all
 
-    You can also follow the manual process below.
+You can also follow the manual process below.
 
-    If you are on Ubuntu / Debian based systems:
+If you are on Ubuntu / Debian based systems:
+
     ```
     sudo su -l www-data -s /bin/bash -c "bash /var/www/MISP/app/Console/worker/start.sh"
     ```
 
-    If you are on RHEL / Fedora based systems:
+If you are on RHEL / Fedora based systems:
+
     ```
     su -s /bin/bash apache -c 'bash /var/www/MISP/app/Console/worker/start.sh'
     ```
+
 ### 3. How can I redirect HTTP to HTTPs?
 
 ```
@@ -84,46 +88,49 @@ During a [Hackathon](https://hackathon.hack.lu) a small tool called [MISP-Sizer]
         ServerSignature Off
 </VirtualHost>
 ```
-   (Taken from http://www.vanimpe.eu/2015/05/31/getting-started-misp-malware-information-sharing-platform-threat-sharing-part-3/)
+
+(Taken from http://www.vanimpe.eu/2015/05/31/getting-started-misp-malware-information-sharing-platform-threat-sharing-part-3/)
 
 ### 4. How can I define the default sharing level?
 
-    MISP allows you to define the group of people with whom you want to share your threat data. If you do not set it to your preferred default then it’s likely that at one given moment you’ll make an error and share your intel with the wrong group. Defining the sharing level is done with the setting default_event_distribution in the configuration file. There are three levels
+MISP allows you to define the group of people with whom you want to share your threat data. If you do not set it to your preferred default then it’s likely that at one given moment you’ll make an error and share your intel with the wrong group. Defining the sharing level is done with the setting default_event_distribution in the configuration file. There are three levels
+
     ```
     0 : Your organisation only (default)
     1 : This community only
     2 : Connected communities
     3 : All communities
     ```
-    You can set a similar configuration setting for the attributes. The setting default_attribute_distribution has the same values as default_event_distribution. Additionally it has the value event which allows the attribute to get the setting from the event to which it belongs.
 
-   (Taken from http://www.vanimpe.eu/2015/05/31/getting-started-misp-malware-information-sharing-platform-threat-sharing-part-3/)
+You can set a similar configuration setting for the attributes. The setting default_attribute_distribution has the same values as default_event_distribution. Additionally it has the value event which allows the attribute to get the setting from the event to which it belongs.
+
+(Taken from http://www.vanimpe.eu/2015/05/31/getting-started-misp-malware-information-sharing-platform-threat-sharing-part-3/)
 
 ### 5. How can I add organisation logos?
     
-    MISP can be made more appealing to the eye by adding some graphics. You can set your organisation logo by adding an image (.png) that has the same name as your organisation in the directory */var/www/MISP/app/webroot/img/orgs/*. Similarly you can add a footer logo. Add an image to the directory */var/www/MISP/app/webroot/img/custom/* and define the footer logo in the config file (config.php).
+MISP can be made more appealing to the eye by adding some graphics. You can set your organisation logo by adding an image (.png) that has the same name as your organisation in the directory */var/www/MISP/app/webroot/img/orgs/*. Similarly you can add a footer logo. Add an image to the directory */var/www/MISP/app/webroot/img/custom/* and define the footer logo in the config file (config.php).
 
-   Another way of doing it is by logging in your MISP instance with administrator rights, go in the menu *Administration*, sub-menu *Server Settings*, tab *Manage files*. 
+Another way of doing it is by logging in your MISP instance with administrator rights, go in the menu *Administration*, sub-menu *Server Settings*, tab *Manage files*. 
 
-   (Partially taken from http://www.vanimpe.eu/2015/05/31/getting-started-misp-malware-information-sharing-platform-threat-sharing-part-3/)
+(Partially taken from http://www.vanimpe.eu/2015/05/31/getting-started-misp-malware-information-sharing-platform-threat-sharing-part-3/)
 
 ### 6. All workers are starting correctly except _schdlr_ . How can I fix this?
 
-   This can happen if the FQDN of the server hosting the instance has changed. A way to fix this is to flush temporary data stored in redis. This can be done by logging in redis, for example when logging in with redis-cli, and issuing a _*flushall*_ command.
+This can happen if the FQDN of the server hosting the instance has changed. A way to fix this is to flush temporary data stored in redis. This can be done by logging in redis, for example when logging in with redis-cli, and issuing a _*flushall*_ command.
 
 ### 7. How can I import data directly from PDF reports?
 
-   You can use a generic script called IOC parser (https://github.com/armbues/ioc_parser) or use a script published by Palo Alto to convert IOC parser output to a MISP event (https://github.com/PaloAltoNetworks-BD/report_to_misp/). You have also the option to select all the text and paste it in the free-text import form.
+You can use a generic script called IOC parser (https://github.com/armbues/ioc_parser) or use a script published by Palo Alto to convert IOC parser output to a MISP event (https://github.com/PaloAltoNetworks-BD/report_to_misp/). You have also the option to select all the text and paste it in the free-text import form.
 
-  Another option is the new [OCR import module](https://github.com/MISP/misp-modules) that can be used via the import modules. You will need to install the OCR software tesseract.
+Another option is the new [OCR import module](https://github.com/MISP/misp-modules) that can be used via the import modules. You will need to install the OCR software tesseract.
 
 ### 8. I am having trouble updating beyond version 2.4.50 (stuck loading any page beyond the login), what can I do?
 
-  This is most likely due to the fact that MISP did not clean up expired sessions prior to version 2.4.51 automatically and relied on a site admin occasionally cleaning it up using the button found on the diagnostics page. Once you upgrade to 2.4.51, MISP will try to cull the table with each page load by a site-admin, which in some cases if the table has grown to extreme sizes it will get stuck on. To resolve the issue, log into mysql:
+This is most likely due to the fact that MISP did not clean up expired sessions prior to version 2.4.51 automatically and relied on a site admin occasionally cleaning it up using the button found on the diagnostics page. Once you upgrade to 2.4.51, MISP will try to cull the table with each page load by a site-admin, which in some cases if the table has grown to extreme sizes it will get stuck on. To resolve the issue, log into mysql:
 
-   `mysql -u [misp-db-user-name] -p [misp-db-name];`
+`mysql -u [misp-db-user-name] -p [misp-db-name];`
 
-   and execute the following commands:
+and execute the following commands:
 
    ```
    DROP cake_sessions;
@@ -136,13 +143,13 @@ During a [Hackathon](https://hackathon.hack.lu) a small tool called [MISP-Sizer]
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
    ```
 
-   After this everything should work and the session table will be trimmed each time a site admin loads a page.
+After this everything should work and the session table will be trimmed each time a site admin loads a page.
 
 ### 9. I have many failed jobs when doing email notification. What should I do?
 
-  This is most probably due to some encryption failing for some users. We strongly advise to review the current
-  PGP keys and to ensure that they keys are not expired or not supported. The keys can be reviewed at the following
-  location in MISP:
+This is most probably due to some encryption failing for some users. We strongly advise to review the current
+PGP keys and to ensure that they keys are not expired or not supported. The keys can be reviewed at the following
+location in MISP:
 
   ```
   https://<YOUR MISP URL>/users/verifyGPG
@@ -150,26 +157,28 @@ During a [Hackathon](https://hackathon.hack.lu) a small tool called [MISP-Sizer]
 
 ### 10. I have issues with pushing events
 
-  What does connection test for the specific server telling?
+- What does connection test for the specific server telling?
 
-  Is the event you assume is ready to push published?
+- Is the event you assume is ready to push published?
 
-  Is the distribution level set to not to restricted?
+- Is the distribution level set to not to restricted?
 
-  Have you enabled push in the server config you want to push to?
+- Have you enabled push in the server config you want to push to?
 
-  Do you have any limitations to the push rules e.g. limited to a certain TLP Level tag?
+- Do you have any limitations to the push rules e.g. limited to a certain TLP Level tag?
 
-  What is written in your job log?
+- What is written in your job log?
+
   ```
   https://<YOUR MISP URL>/jobs/index
   ```   
-  Have a look at: /var/www/MISP/app/tmp/logs and /var/log/apache2/misp
+
+Have a look at: /var/www/MISP/app/tmp/logs and /var/log/apache2/misp
 
 ### 11. I have many users or API access, what's the best PHP session handler?
 
-  We strongly recommend production-level MISP installation to rely on PHP session in Redis. As Redis is already part
-  of a standard MISP setup, we recommend to enable the redis session handling. To configure the redis session handling in PHP, edit : 
+We strongly recommend production-level MISP installation to rely on PHP session in Redis. As Redis is already part
+of a standard MISP setup, we recommend to enable the redis session handling. To configure the redis session handling in PHP, edit : 
 
   ~~~
   session.save_handler = redis

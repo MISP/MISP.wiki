@@ -108,6 +108,7 @@ Then do not forget to update the python library:
 - Following a discussion with OASIS CTI (moving event to existing report) [Report updates proposal](https://www.misp.software/STIX2.1Reportproposal.pdf) (REJECTED)
 - [Generic event proposal for STIX 2.1](https://www.misp-project.org/generic-event-proposal-STIX-2.1.pdf)
 - Updated indicator SDO to extend with a pattern_language and pattern_version
+- [Generic patterning for indicator](https://www.misp-project.org/Indicator\ rework\ with\ alternate\ implementations.pdf) (REJECTED)
 
 # Mapping
 

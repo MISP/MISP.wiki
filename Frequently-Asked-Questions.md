@@ -86,7 +86,11 @@ If you are on RHEL / Fedora based systems:
 
 (Taken from http://www.vanimpe.eu/2015/05/31/getting-started-misp-malware-information-sharing-platform-threat-sharing-part-3/)
 
-### 4. How can I define the default sharing level?
+### 4. When I try to access my new installation, I am redirected to localhost:8443 and get an error.
+
+By default, MISP runs on a local instance and is setup for local access upon installation. This allows you to setup security and customizations before making it available elsewhere. If you would like to access the MISP instance from a remote host (including another VM host/client), assign an IP to the MISP host and point your browser accordingly. Upon login, you may get the “localhost:8443” redirection. Change that piece of the URL back to the IP assigned to the MISP host (or associated DNS name) and refresh the browser. Once in, go to Administration - Server Settings and Maintenance - MISP settings. You can change the top two items to your MISP IP or DNS name and the redirect will start using that address instead of 'localhost'.
+
+### 5. How can I define the default sharing level?
 
 MISP allows you to define the group of people with whom you want to share your threat data. If you do not set it to your preferred default then it’s likely that at one given moment you’ll make an error and share your intel with the wrong group. Defining the sharing level is done with the setting default_event_distribution in the configuration file. There are three levels
 
@@ -99,7 +103,7 @@ You can set a similar configuration setting for the attributes. The setting defa
 
 (Taken from http://www.vanimpe.eu/2015/05/31/getting-started-misp-malware-information-sharing-platform-threat-sharing-part-3/)
 
-### 5. How can I add organisation logos?
+### 6. How can I add organisation logos?
     
 MISP can be made more appealing to the eye by adding some graphics. You can set your organisation logo by adding an image (.png) that has the same name as your organisation in the directory */var/www/MISP/app/webroot/img/orgs/*. Similarly you can add a footer logo. Add an image to the directory */var/www/MISP/app/webroot/img/custom/* and define the footer logo in the config file (config.php).
 
@@ -107,17 +111,17 @@ Another way of doing it is by logging in your MISP instance with administrator r
 
 (Partially taken from http://www.vanimpe.eu/2015/05/31/getting-started-misp-malware-information-sharing-platform-threat-sharing-part-3/)
 
-### 6. All workers are starting correctly except _schdlr_ . How can I fix this?
+### 7. All workers are starting correctly except _schdlr_ . How can I fix this?
 
 This can happen if the FQDN of the server hosting the instance has changed. A way to fix this is to flush temporary data stored in redis. This can be done by logging in redis, for example when logging in with redis-cli, and issuing a _*flushall*_ command.
 
-### 7. How can I import data directly from PDF reports?
+### 8. How can I import data directly from PDF reports?
 
 You can use a generic script called IOC parser (https://github.com/armbues/ioc_parser) or use a script published by Palo Alto to convert IOC parser output to a MISP event (https://github.com/PaloAltoNetworks-BD/report_to_misp/). You have also the option to select all the text and paste it in the free-text import form.
 
 Another option is the new [OCR import module](https://github.com/MISP/misp-modules) that can be used via the import modules. You will need to install the OCR software tesseract.
 
-### 8. I am having trouble updating beyond version 2.4.50 (stuck loading any page beyond the login), what can I do?
+### 9. I am having trouble updating beyond version 2.4.50 (stuck loading any page beyond the login), what can I do?
 
 This is most likely due to the fact that MISP did not clean up expired sessions prior to version 2.4.51 automatically and relied on a site admin occasionally cleaning it up using the button found on the diagnostics page. Once you upgrade to 2.4.51, MISP will try to cull the table with each page load by a site-admin, which in some cases if the table has grown to extreme sizes it will get stuck on. To resolve the issue, log into mysql:
 
@@ -136,7 +140,7 @@ and execute the following commands:
 
 After this everything should work and the session table will be trimmed each time a site admin loads a page.
 
-### 9. I have many failed jobs when doing email notification. What should I do?
+### 10. I have many failed jobs when doing email notification. What should I do?
 
 This is most probably due to some encryption failing for some users. We strongly advise to review the current
 PGP keys and to ensure that they keys are not expired or not supported. The keys can be reviewed at the following
@@ -146,7 +150,7 @@ location in MISP:
   https://<YOUR MISP URL>/users/verifyGPG
   ```
 
-### 10. I have issues with pushing events
+### 11. I have issues with pushing events
 
 - What does connection test for the specific server telling?
 
@@ -164,7 +168,7 @@ location in MISP:
 
 Have a look at: /var/www/MISP/app/tmp/logs and /var/log/apache2/misp
 
-### 11. I have many users or API access, what's the best PHP session handler?
+### 12. I have many users or API access, what's the best PHP session handler?
 
 We strongly recommend production-level MISP installation to rely on PHP session in Redis. As Redis is already part
 of a standard MISP setup, we recommend to enable the redis session handling. To configure the redis session handling in PHP, edit : 
@@ -174,12 +178,12 @@ of a standard MISP setup, we recommend to enable the redis session handling. To 
   session.save_path = "tcp://127.0.0.1:6379
 ~~~
 
-### 12. Upgrading from MISP 2.4.65 to MISP 2.4.66 - Unable to merge due to the Composer file.
+### 13. Upgrading from MISP 2.4.65 to MISP 2.4.66 - Unable to merge due to the Composer file.
 
 In MISP 2.4.66, Composer is included by default to avoid the risk of downloading a rogue PHP Composer version (if the composer repository is compromised or MiTM are performed) via the download and php execution. But when upgrading (via a git pull), the git merge process might complain about the composer phar file still being there. You can safely remove that file and `git pull origin 2.4` again.
 
 
-### 13. Is there TAXII support? 
+### 14. Is there TAXII support? 
 
 A TAXII 1 implementation can be found at https://github.com/MISP/MISP-Taxii-Server . 
 This is mostly a TAXII server hooked up to MISP, meant to receive STIX files to its in box and uploading them to MISP.
@@ -187,11 +191,11 @@ There is also an experimental feature to push MISP events to the TAXII server wh
 
 TAXII 2 support will be provided in the future once the specification, which is at time of writing in draft, reaches a stable form.
 
-### 14. Wipe MISP data - Remove all data
+### 15. Wipe MISP data - Remove all data
 
 If you need to start from scratch with your MISP database and remove all data you can use the [`misp-wipe`](https://github.com/MISP/MISP/tree/2.4/tools/misp-wipe)  script provided in the `tools/` folder.
 
-### 15. Constantly acknowledging my self-signed certificate drives me nuts
+### 16. Constantly acknowledging my self-signed certificate drives me nuts
 
 You want to add it in 2 places: Your browser(s) and your OS.
 
@@ -222,7 +226,7 @@ Sources: [CLI](https://askubuntu.com/questions/645818/how-to-install-certificate
 
 [For the Firefox Browser](https://superuser.com/questions/1054724/how-to-make-firefox-ignore-all-ssl-certification-errors)
 
-### 16. How can I change the theme?
+### 17. How can I change the theme?
 
 MISP uses [bootstrap.css](https://getbootstrap.com) the specific CSS file can be found on a typical MISP install at `/var/www/MISP/app/webroot/css/bootstrap.css`. 
 

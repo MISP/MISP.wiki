@@ -243,3 +243,26 @@ Some bootswatch themes applied on MISP:
 * https://i.imgur.com/4AJCPgf.png
 * https://i.imgur.com/JuMGm8U.png
 * https://i.imgur.com/v1Wu6xW.png
+
+### 18. How can I deal with a MISP instance that has pulled in feeds over and over into new events, generating hundreds of GBs of junk correlations, rendering the instance unusable?
+
+
+Step 1: ensure that all your CSV/freetext source_format feeds are using the fixed event setting. If you want to make sure this is the case, you can run this SQL query instead of doing it manually:
+
+```
+UPDATE feeds SET fixed_event = 1 WHERE source_format="csv" OR source_format="freetext";
+```
+
+Step 2: purge all of your correlations (this will make the next steps much faster), for which you have two methods at your disposal:
+  - either go to your administration -> server settings -> MISP tab and set `MISP.completely_disable_correlation` to true
+  - via MYSQL run `TRUNCATE correlations;`
+
+Step 3: purge all of your feed data that have been pulled into multiple events. The easiest way of doing this: check which feeds are enabled (ignore misp source format feeds, they are not causing issues) and note down the IDs. Afterwards, use the CLI cleanup tool to remove all the feed events:
+
+`/var/www/MISP/app/Console/cake Admin purgeFeedEvents [user_id] [feed_id]`
+
+Execute this for each feed that you had enabled, replacing user_id with your admin user's ID and feed_id with the individual feed IDs on your list.
+
+Step 4: recorrelate your data, depending on which method you've used in Step 2 you have two options:
+  - either go to your administration -> server settings -> MISP tab and set `MISP.completely_disable_correlation` to false
+  - recorrelate your current data-set via the recorrelate attributes tool on `/pages/display/administration`

@@ -266,3 +266,10 @@ Execute this for each feed that you had enabled, replacing user_id with your adm
 Step 4: recorrelate your data, depending on which method you've used in Step 2 you have two options:
   - either go to your administration -> server settings -> MISP tab and set `MISP.completely_disable_correlation` to false
   - recorrelate your current data-set via the recorrelate attributes tool on `/pages/display/administration`
+
+### 19. I can no longer log in. How do I reset the admin password?
+
+You can reset the password via the console. 
+See https://github.com/MISP/MISP/issues/1160
+
+`/var/www/MISP/app/Console/cake Password [email] [password]`

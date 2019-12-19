@@ -1,4 +1,7 @@
 # General questions
+
+This FAQ is regularly published in [misp-book](https://www.circl.lu/doc/misp/faq/).
+
 ### 1. Where can I get support?
 
 If you have feature requests or you found a bug you can open a ticket on [MISP's github repository issues](https://github.com/MISP/MISP/issues).

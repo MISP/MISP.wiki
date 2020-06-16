@@ -13,6 +13,7 @@ The following repositories are done:
 * [x] https://github.com/MISP/misp-taxonomies
 * [x] https://github.com/MISP/PyMISP
 * [x] https://github.com/MISP/misp-galaxy
+* [x] https://github.com/MISP/mail_to_misp
 
 The procedure is following:
 

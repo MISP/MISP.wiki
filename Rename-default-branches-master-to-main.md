@@ -1,3 +1,5 @@
+Ref: https://www.hanselman.com/blog/EasilyRenameYourGitDefaultBranchFromMasterToMain.aspx
+
 The following repositories are done:
 * [x] https://github.com/MISP/PyMISPObjectTemplates
 * [x] https://github.com/MISP/PyMISPWarningLists

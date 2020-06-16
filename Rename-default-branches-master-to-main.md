@@ -14,6 +14,7 @@ The following repositories are done:
 * [x] https://github.com/MISP/PyMISP
 * [x] https://github.com/MISP/misp-galaxy
 * [x] https://github.com/MISP/mail_to_misp
+* [x] https://github.com/MISP/misp-training
 
 The procedure is following:
 

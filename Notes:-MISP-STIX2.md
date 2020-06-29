@@ -143,39 +143,3 @@ Then do not forget to update the python library:
 # Visualize directly all the objects id:
 
 cat {filename} | grep "id\\"" | grep "\\-" | grep -v "CVE" | cut -f2 -d: | sed -e "s/\\"//g" | grep -v "CAPEC" | grep -v "CWE" | sed -e "s/,//g" | sed -e "s/ //g"
-
-# Notes on the STIX 2.1 changes
-
-## STIX 2.1 Domain Objects
-
-### Attack Pattern
-There is no way to specify if the attack pattern only describes ways that adversaries attempt to compromise targets or if they actually executed it.
-
-### Course of action
-As for the attack pattern objects, we have no way to differentiate recommendations from actual courses of action taken.
-
-The description of what a Course of Action is (`A Course of Action is an action taken either to prevent an attack or to respond to an attack in progress.`) is not 100% clear to make a difference.
-
-### Grouping
-(Rather a note for us than actual comments on the implementation of the object)
-
-We need to decide if we stick to reports, or use groupings in some cases for MISP events...
-
-### Objects not mapped at all at the moment in MISP
-- Campaign
-- Malware Analysis
-- Opinion
-
-## STIX 2.1 Cyber-Observable Objects
-
-### EmailAddress
-There is still no way to have display names withtout the email address
-
-### File
-Filenames and paths cannot be multiple.
-
-### Side notes on some objects
-#### Artifact
-It would be helpful to have a filename property
-#### Software
-There is in this object a CPE property, which is absent from the Vulnerability object...

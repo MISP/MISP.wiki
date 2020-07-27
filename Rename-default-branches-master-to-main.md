@@ -17,6 +17,7 @@ The following repositories are done:
 * [x] https://github.com/MISP/misp-galaxy
 * [x] https://github.com/MISP/mail_to_misp
 * [x] https://github.com/MISP/misp-training
+* [x] https://github.com/MISP/threat-actor-intelligence-server
 
 The procedure is following:
 

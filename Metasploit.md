@@ -61,3 +61,16 @@ Use Info to view options
 If you need to change an option type ‘set OPTION VALUE’ (tab complete works on these) 
 
 
+
+
+notes
+
+TECH Journal Entries for Metasploit
+
+Take helpful notes on using Metasploit
+
+How to initialize
+How to search
+Configure modules
+Issues and steps to resolve them
+Again, you will need to be able to use Metasploit on a

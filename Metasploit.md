@@ -53,3 +53,11 @@ Part II:
 
 6. Search for one of the software versions found in the db_nmap scan within Metasploit and post the results. Post Screenshot
 
+** Finding and Using Modules ** 
+
+Use ‘search’ to look for modules
+Then type ‘use MODULE/PATH’ to use the module
+Use Info to view options
+If you need to change an option type ‘set OPTION VALUE’ (tab complete works on these) 
+
+

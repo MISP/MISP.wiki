@@ -276,3 +276,9 @@ You can reset the password via the console.
 See https://github.com/MISP/MISP/issues/1160
 
 `/var/www/MISP/app/Console/cake Password [email] [password]`
+
+### 20. I can no longer sync large events / fetch the event index of a remote instance while syncing
+
+If your logs show that the remote is not in fact sending JSON as a response, one thing to check is whether the remote uses a reverse proxy that has message size limitations. nginx seems to have such a default limitation, so even if your php `post_max_size` is configured correctly, messages may fail and return an error message from the reverse proxy instead of the desired JSON. 
+
+In the case of nginx the setting is `client_max_body_size`, make sure that you set it to a sufficiently high number.

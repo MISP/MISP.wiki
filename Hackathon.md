@@ -4,6 +4,12 @@
 
 It's a great opportunity to meet the team in a friendly atmosphere and work on your favourite information sharing software in order to improve it and make an even better tool.
 
+[Current upcoming hackathon](https://misp-project.org/hackathon/)
+
+## Historical Information Hackathon
+
+## (4th) MISP Hackathon 2018 - 7th - 9th August
+
 The Open Source Security Software Hackathon is back. Fourth edition - 7-9 August 2018
 
 ## Practical details
@@ -110,8 +116,6 @@ session available during the event to track down the tasks, works and open ideas
 * Provide redis export from MISP
 * Deciding on how to handle the samples
 
-
-## Historical Information Hackathon
 
 ### (1st) MISP Hackathon 2016 - 4th August 
 

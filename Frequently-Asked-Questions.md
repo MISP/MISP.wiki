@@ -299,9 +299,7 @@ If your logs show that the remote is not in fact sending JSON as a response, one
 
 In the case of nginx the setting is `client_max_body_size`, make sure that you set it to a sufficiently high number.
 
-### 21. How do i install a new (self-signed/organization internal) to the MISP trust store?
-### 21. How do i update what root CA's MISP trusts?
-### 21. How do i make MISP use my system certificate/trust store?
+### 21. How do i install a new (self-signed/organization internal) to the MISP trust store? How do i update what root CA's MISP trusts? How do i make MISP use my system certificate/trust store?
 
 CakePHP, and thus MISP, distributes and by default uses a local copy of the Mozilla CA bundle. It may sometimes be useful to configure MISP to use the host system trust store. This is also the recommended way to add new certificates for MISP to trust.
 

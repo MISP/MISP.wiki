@@ -147,7 +147,7 @@ This is most likely due to the fact that MISP did not clean up expired sessions 
 `mysql -u [misp-db-user-name] -p [misp-db-name];`
 
 and execute the following commands:
-
+```
    DROP cake_sessions;
    CREATE TABLE IF NOT EXISTS `cake_sessions` (
      `id` varchar(255) COLLATE utf8_bin NOT NULL DEFAULT '',
@@ -156,7 +156,7 @@ and execute the following commands:
      PRIMARY KEY (`id`),
      INDEX `expires` (`expires`)
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
-
+```
 After this everything should work and the session table will be trimmed each time a site admin loads a page.
 
 ### 10. I have many failed jobs when doing email notification. What should I do?
@@ -298,3 +298,27 @@ See https://github.com/MISP/MISP/issues/1160
 If your logs show that the remote is not in fact sending JSON as a response, one thing to check is whether the remote uses a reverse proxy that has message size limitations. nginx seems to have such a default limitation, so even if your php `post_max_size` is configured correctly, messages may fail and return an error message from the reverse proxy instead of the desired JSON. 
 
 In the case of nginx the setting is `client_max_body_size`, make sure that you set it to a sufficiently high number.
+
+### 21. How do i install a new (self-signed/organization internal) to the MISP trust store?
+### 21. How do i update what root CA's MISP trusts?
+### 21. How do i make MISP use my system certificate/trust store?
+
+CakePHP, and thus MISP, distributes and by default uses a local copy of the Mozilla CA bundle. It may sometimes be useful to configure MISP to use the host system trust store. This is also the recommended way to add new certificates for MISP to trust.
+
+MISP will default to the bundled Mozilla certificate bundle shipped with the CakePHP framework, which may be rather stale. If you wish to use an alternate bundle, you can set `MISP.ca_path` to the path to the bundle to use. This setting can only be modified via the CLI.
+
+#### Debian/Ubuntu and deratives:
+```
+# cp new-root.crt /usr/share/ca-certificates/
+# update-ca-certificates
+```
+Set `MISP.ca_path` to `/etc/ssl/certs/ca-certificates.crt`. This must be changed via the `cake` CLI, it can not be changed in the web GUI.
+
+#### Red Hat/Rocky/Alma and deratives:
+```
+# cp new-root.crt /usr/share/pki/ca-trust-source/anchors/
+# update-ca-trust
+```
+Set `MISP.ca_path` to `/etc/pki/ca-trust/extracted/openssl/ca-bundle.trust.crt`. This must be changed via the `cake` CLI, it can not be changed in the web GUI.
+
+The MISP settings GUI may complain that MISP.ca_path is not set to a PEM file. Both these files are PEM files with a *.crt filename extension.

@@ -432,6 +432,6 @@ _If your setup differs, please adapt the paths and commands accordingly, the tro
   sudo service redis restart # restart redis
   /var/www/MISP/app/Console/cake Admin restartWorkers # restart workers
   ```
-2. MISP Workers rely on Redis and CakeResque, check FAQ question #22 to solve issues related to that.
+2. MISP Workers rely on Redis and CakeResque, check [FAQ question #22](https://github.com/MISP/MISP/wiki/Frequently-Asked-Questions#22-how-do-i-solve-the-connection-refused-error-with-redis--cakeresque) to solve related issues.
 
 3. Since MISP version 2.4.151 there is a new Background Jobs / Workers backend available, but it requires a manual setup for now, a migration guide can be found here: https://gist.github.com/righel/8ebc6c84341f2aea7d0bfa124e535ef8.

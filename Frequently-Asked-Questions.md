@@ -299,7 +299,7 @@ If your logs show that the remote is not in fact sending JSON as a response, one
 
 In the case of nginx the setting is `client_max_body_size`, make sure that you set it to a sufficiently high number.
 
-### 21. How do i install a new (self-signed/organization internal) to the MISP trust store? How do i update what root CA's MISP trusts? How do i make MISP use my system certificate/trust store?
+### 21. How do I install a new (self-signed/organization internal) to the MISP trust store? How do I update what root CA's MISP trusts? How do I make MISP use my system certificate/trust store?
 
 MISP will default to the bundled Mozilla certificate bundle shipped with the CakePHP framework, which may be rather stale. It may sometimes be useful to configure MISP to use the host system trust store. 
 
@@ -320,3 +320,118 @@ Set `MISP.ca_path` to `/etc/ssl/certs/ca-certificates.crt`. This must be changed
 Set `MISP.ca_path` to `/etc/pki/ca-trust/extracted/openssl/ca-bundle.trust.crt`. This must be changed via the `cake` CLI, it can not be changed in the web GUI.
 
 The MISP settings GUI may complain that MISP.ca_path is not set to a PEM file. Both these files are PEM files with a *.crt filename extension.
+
+### 22. How do I solve the `Connection refused` error with `Redis` / `CakeResque`?
+
+_In this troubleshooting guide we assume you are running a default MISP installation located in `/var/www/MISP` with the user `www-data` running on a `Ubuntu`/`Debian` system._
+
+_If your setup differs, please adapt the paths and commands accordingly, the troubleshooting steps remain the same._
+
+1. Check `redis` is running:
+    ```
+        $ sudo service redis status
+        ● redis-server.service - Advanced key-value store
+             Loaded: loaded (/lib/systemd/system/redis-server.service; enabled; vendor preset: enabled)
+             Active: active (running) since Wed 2021-12-01 08:27:32 CET; 1 day 1h ago
+               Docs: http://redis.io/documentation,
+                     man:redis-server(1)
+            Process: 70007 ExecStart=/usr/bin/redis-server /etc/redis/redis.conf (code=exited, status=0/SUCCESS)
+           Main PID: 70100 (redis-server)
+              Tasks: 4 (limit: 38094)
+             Memory: 123.6M
+             CGroup: /system.slice/redis-server.service
+                     └─70100 /usr/bin/redis-server 127.0.0.1:6379
+
+        déc. 01 08:27:32 lucho-e14 systemd[1]: Starting Advanced key-value store...
+        déc. 01 08:27:32 lucho-e14 systemd[1]: redis-server.service: Can't open PID file /run/redis/redis-server.pid (yet?) after start: Operation not permitted
+        déc. 01 08:27:32 lucho-e14 systemd[1]: Started Advanced key-value store.
+    ```
+    
+    In the following section we can see the host and port where `redis-server` is bind to:
+    ```
+    CGroup: /system.slice/redis-server.service
+             └─70100 /usr/bin/redis-server 127.0.0.1:6379
+     ```
+     
+     **host:** 127.0.0.1
+     **port:** 6379
+
+2. Restart `redis` and check the status a few seconds after:
+
+    ```
+    $ sudo service redis restart
+    # wait 30 seconds
+    $ sudo service redis status
+    # output should contain: Active: active (running)
+    ```
+3. If `redis` fails to start skip to jump **7.**
+4. Test the connection using `redis-cli`:
+    ```
+    $ redis-cli
+    127.0.0.1:6379> ping
+    PONG
+    127.0.0.1:6379> 
+    ```
+    
+    If using non-default host, port or password:
+    ```
+    $ redis-cli -h 10.0.0.1 -p 63379 -a 'YOUR_SECRET_PASSWORD'
+    10.0.0.1:63379> ping
+    PONG
+    10.0.0.1:63379> 
+    ```
+5. Check `redis` configuration settings in `MISP`:
+    `/var/www/MISP/app/Config/config.php`
+    ```
+    'redis_host' => '127.0.0.1',
+    'redis_port' => 6379,
+    'redis_database' => 13,
+    'redis_password' => '',
+    ```
+    These values must match the values set in the `CakeResque` configuration file:
+    `/var/www/MISP/app/Plugin/CakeResque/Config/config.php`
+    ```
+    'Redis' => array(
+        'host' => 'localhost',		// Redis server hostname
+        'port' => 6379,			// Redis server port
+        'database' => 0,			// Redis database number
+        'namespace' => 'resque',	// Redis keys namespace
+        'password' => null		// Redis password
+    ),
+    ```
+    
+    And these values must match the host and port redis is running, as stated in the `redis status` command output  from **1.**
+    
+    `redis-server` settings can be found and changed in the following configuration file:
+    `sudo cat /etc/redis/redis.conf`
+             
+6. Check if you have a firewall running:
+    ```
+    $ sudo ufw status
+    Status: inactive
+    ```
+    If active, check the rules allow connections from your `MISP` instance to your `redis` host and port.
+    
+    To view traffic to `redis`:
+    `$ sudo tcpdump -n -i lo port 6379`
+
+7. If problem persists, attach the following logs:
+    * `/var/www/MISP/app/tmp/logs/error.log`
+    * `/var/www/MISP/app/tmp/logs/resque-worker-error.log`
+    * `/var/www/MISP/app/tmp/logs/resque-scheduler-error.log`
+    * `journalctl -xe`
+
+### 23. I have issues with MISP Workers, how do I solve them?
+1. Check for file permissions issues:
+  ```
+  sudo chown -R www-data:www-data /var/www/MISP
+  sudo chmod -R 750 /var/www/MISP
+  sudo chmod -R g+ws /var/www/MISP/app/tmp
+  sudo chmod -R g+ws /var/www/MISP/app/files
+  sudo chmod -R g+ws /var/www/MISP/app/files/scripts/tmp
+  sudo service redis restart # restart redis
+  /var/www/MISP/app/Console/cake Admin restartWorkers # restart workers
+  ```
+2. MISP Workers rely on Redis and CakeResque, check FAQ question #22 to solve issues related to that.
+
+3. Since MISP version 2.4.151 there is a new Background Jobs / Workers backend available, but it requires a manual setup for now, a migration guide can be found here: https://gist.github.com/righel/8ebc6c84341f2aea7d0bfa124e535ef8.

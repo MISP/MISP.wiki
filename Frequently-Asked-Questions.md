@@ -437,7 +437,8 @@ _If your setup differs, please adapt the paths and commands accordingly, the tro
 3. Since MISP version 2.4.151 there is a new Background Jobs / Workers backend available, but it requires a manual setup for now, a migration guide can be found here: https://github.com/MISP/MISP/blob/2.4/docs/background-jobs-migration-guide.md.
 
 ### 24. What if I want to remove authentication?
-In MISP you cannot actually remove authentication, but it is possible to bypass it forcing access
+In MISP you cannot actually remove authentication, but it is possible to bypass it forcing access.
+
 In the MISP configuration file, add the following line
 
 `RequestHeader add dummy-auth "foobar"`

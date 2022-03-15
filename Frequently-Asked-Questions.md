@@ -435,3 +435,25 @@ _If your setup differs, please adapt the paths and commands accordingly, the tro
 2. MISP Workers rely on Redis and CakeResque, check [FAQ question #22](https://github.com/MISP/MISP/wiki/Frequently-Asked-Questions#22-how-do-i-solve-the-connection-refused-error-with-redis--cakeresque) to solve related issues.
 
 3. Since MISP version 2.4.151 there is a new Background Jobs / Workers backend available, but it requires a manual setup for now, a migration guide can be found here: https://github.com/MISP/MISP/blob/2.4/docs/background-jobs-migration-guide.md.
+
+### 24. What if I want to remove authentication?
+In MISP you cannot actually remove authentication, but it is possible to bypass it forcing access
+In the MISP configuration file, add the following line
+
+`RequestHeader add dummy-auth "foobar"`
+
+where foobar is some value you choose.
+
+_Note: do not use "\_", instead use "-" then PHP will convert into "\_"_
+
+Then configure the CustomAuth plugin in the following way (**IMPORTANT**: dummy_auth must be capitalized in the plugin configuration):
+
+![image](https://user-images.githubusercontent.com/52070642/158359354-1eed8553-2492-4e23-aab9-921d53f46bbb.png)
+
+And set a readonly user for authentication (in this way the access will not be administrative)
+
+![image](https://user-images.githubusercontent.com/52070642/158359389-f57271ae-dff7-4448-b8e7-b910508f1156.png)
+
+Finally, restart apache2
+
+`systemctl restart apache2`

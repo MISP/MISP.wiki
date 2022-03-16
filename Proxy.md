@@ -14,9 +14,6 @@ You can check if your proxy configuration is working in the MISP diagnostics pag
 
 When the diagnostics page shows the _"Getting URL via proxy failed"_ the best is to check the MISP error logs (/var/www/MISP/app/tmp/logs/error.log) to get more details.
 
-
-
-
 ### tls_process_server_certificate:certificate verify failed
 
 Full error log:
@@ -73,11 +70,13 @@ To add your proxy certificate CA to the MISP CA bundle you need to do the follow
    ```
 4. If the curl request worked, add the proxy CA cert to the MISP internal CA bundle, from the MISP instance terminal, run:
    ```
-   echo "Company Proxy CA" >> /var/www/MISP/app/Lib/cakephp/lib/Cake/Config/cacert.pem
-   echo "======================" >> /var/www/MISP/app/Lib/cakephp/lib/Cake/Config/cacert.pem
-   cat proxy-cacert.pem >> /var/www/MISP/app/Lib/cakephp/lib/Cake/Config/cacert.pem
+   sudo cp /var/www/MISP/app/Lib/cakephp/lib/Cake/Config/cacert.pem /etc/ssl/certs/misp-ca-bundle.pem
+   sudo echo "" >> /etc/ssl/certs/misp-ca-bundle.pem
+   sudo echo "Company Proxy CA" >> /etc/ssl/certs/misp-ca-bundle.pem
+   sudo echo "======================" >> /etc/ssl/certs/misp-ca-bundle.pem
+   sudo cat proxy-cacert.pem >> /etc/ssl/certs/misp-ca-bundle.pem
    ```
-   The contents for the `/var/www/MISP/app/Lib/cakephp/lib/Cake/Config/cacert.pem` file should look similar to this:
+   The contents for the `/etc/ssl/certs/misp-ca-bundle.pem` file should look similar to this:
    ```
    [...]
    
@@ -96,8 +95,14 @@ To add your proxy certificate CA to the MISP CA bundle you need to do the follow
    b3J0U3dpZ2dlcjEXMBUGA1UECxMOUG9ydFN3aWdnZXIgQ0ExFzAVBgNVBAMTDlBv
    cnRTd2lnZ2VyIENBMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAy/O9
    [...]
+5. Update the `MISP.ca_path` setting with the value `/etc/ssl/certs/misp-ca-bundle.pem`, run:
+   ```
+   sudo -u www-data /var/www/MISP/app/Console/cake Admin setSetting MISP.ca_path /etc/ssl/certs/misp-ca-bundle.pem
+   Setting "MISP.ca_path" changed to "/etc/ssl/certs/misp-ca-bundle.pem"
+   ```
 
-5. Check the MISP diagnostics page, go to _`Administration` -> `Server Settings & Maintenance` -> `Diagnostics`_ (https://MISP_HOST/servers/serverSettings/diagnostics).
+
+6. Check the MISP diagnostics page, go to _`Administration` -> `Server Settings & Maintenance` -> `Diagnostics`_ (https://MISP_HOST/servers/serverSettings/diagnostics).
 
    ![MISP proxy diagnostics ok](https://user-images.githubusercontent.com/1659902/158559302-1e12f7c6-eba7-4849-b2c9-27e4ef6af9bb.png)
 

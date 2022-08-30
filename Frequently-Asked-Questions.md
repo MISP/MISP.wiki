@@ -305,21 +305,29 @@ MISP will default to the bundled Mozilla certificate bundle shipped with the Cak
 
 If you wish to use an alternate bundle, you can set `MISP.ca_path` to the path to the bundle to use. This setting can only be modified via the CLI. This is also the recommended way to add new certificates for MISP to trust.
 
+The MISP settings GUI may complain that MISP.ca_path is not set to a PEM file. Both the suggested system certificate stores are PEM files with a *.crt filename extension.
+
+_Please be aware that after changing this setting you will have to terminate and restart all your MISP workers._
+
 #### Debian/Ubuntu and deratives:
+To add a new (i.e. self-signed) certificate:
 ```
 # cp new-root.crt /usr/share/ca-certificates/
 # update-ca-certificates
 ```
-Set `MISP.ca_path` to `/etc/ssl/certs/ca-certificates.crt`. This must be changed via the `cake` CLI, it can not be changed in the web GUI.
+Using system certificates:
+
+Set `MISP.ca_path` to `/etc/ssl/certs/ca-certificates.crt`. This must be changed via the `cake` CLI or directly in config.php, it can not be changed in the web GUI.
 
 #### Red Hat/Rocky/Alma and deratives:
+To add a new (i.e. self-signed) certificate:
 ```
 # cp new-root.crt /usr/share/pki/ca-trust-source/anchors/
 # update-ca-trust
 ```
-Set `MISP.ca_path` to `/etc/pki/ca-trust/extracted/openssl/ca-bundle.trust.crt`. This must be changed via the `cake` CLI, it can not be changed in the web GUI.
+Using system certificates:
 
-The MISP settings GUI may complain that MISP.ca_path is not set to a PEM file. Both these files are PEM files with a *.crt filename extension.
+Set `MISP.ca_path` to `/etc/pki/ca-trust/extracted/openssl/ca-bundle.trust.crt`. This must be changed via the `cake` CLI or directly in config.php, it can not be changed in the web GUI.
 
 ### 22. How do I solve the `Connection refused` error with `Redis` / `CakeResque`?
 

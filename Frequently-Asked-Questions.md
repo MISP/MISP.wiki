@@ -467,7 +467,7 @@ Finally, restart apache2
 
 `systemctl restart apache2`
 
-### 23. I am getting weird errors when trying to do pretty much anything on MISP, complaining about datetime issues
+### 25. I am getting weird errors when trying to do pretty much anything on MISP, complaining about datetime issues
 
 #### Example:
 

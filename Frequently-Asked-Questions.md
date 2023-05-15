@@ -466,3 +466,44 @@ And set a readonly user for authentication (in this way the access will not be a
 Finally, restart apache2
 
 `systemctl restart apache2`
+
+### 23. I am getting weird errors when trying to do pretty much anything on MISP, complaining about datetime issues
+
+#### Example:
+
+[PDOException] SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '1684152909' for column `misp`.`logs`.`created` at row 1
+
+#### Explanation and solution:
+
+After loads of frustrations and heroic debugging efforts from https://github.com/3c7 we now know what causes it.
+
+MariaDB tables created in older versions of MariaDB used a different internal datetime field mechanism. When you updated your MariaDB to a more recent version, the tables did not get updated, and MariaDB handles this by trying to "warn" the users that the field is still in the old datetime format.
+
+What this looks like in practice when you run a describe?
+
+```
+MariaDB [misp]> describe event_blocklists;
++------------+----------------------------+------+-----+---------+----------------+
+| Field      | Type                       | Null | Key | Default | Extra          |
++------------+----------------------------+------+-----+---------+----------------+
+| id         | int(11)                    | NO   | PRI | NULL    | auto_increment |
+| event_uuid | varchar(40)                | NO   | UNI | NULL    |                |
+| created    | datetime /* mariadb-5.3 */ | YES  |     | NULL    |                |
+| event_info | text                       | NO   |     | NULL    |                |
+| comment    | text                       | YES  |     | NULL    |                |
+| event_orgc | varchar(255)               | NO   | MUL | NULL    |                |
++------------+----------------------------+------+-----+---------+----------------+
+```
+
+For some reason they figured that barfing this directly back in the type column would be helpful - sadly in our case it's quite the opposite. CakePHP does column introspection for each model, matching each column type to formatters for data entry. "datetime" gets mapped to a handler that will pass back datetime strings. "datetime /* mariadb-5.3 */" doesn't match anything and thus it seems to fall back to integers.
+
+#### tl;dr:
+
+```
+ALTER TABLE `logs` MODIFY `created` datetime;
+ALTER TABLE `event_blocklists` MODIFY `created` datetime;
+```
+
+will convert the datetime fields to the correct format and get rid of the dodgy name in the describe output, solving the issue.
+
+We'll be implementing a diagnostic tool for this in the future, for now this should be a quick fix though.

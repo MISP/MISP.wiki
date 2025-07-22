@@ -1,6 +1,6 @@
 
 If you see the following error in the Scheduled Tasks index, it means your scheduler worker is not running.
-<img width="1625" height="171" alt="image" src="https://github.com/user-attachments/assets/0934740f-fd73-472e-a447-93410a5d794c" />
+<img alt="image" src="https://github.com/user-attachments/assets/0934740f-fd73-472e-a447-93410a5d794c" />
 
 Follow the next steps to configure it.
 1.

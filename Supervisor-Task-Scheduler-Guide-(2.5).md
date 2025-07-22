@@ -1,3 +1,7 @@
+
+<img width="2726" height="557" alt="image" src="https://github.com/user-attachments/assets/c1b32b4c-af82-425a-8070-ebc2b5c70087" />
+
+
 ```
 [program:scheduler]
 directory=/var/www/MISP

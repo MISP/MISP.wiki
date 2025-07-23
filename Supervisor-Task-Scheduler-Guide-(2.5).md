@@ -5,7 +5,7 @@ If you see the following error in the **Scheduled Tasks** index, it means your s
 <img alt="image" src="https://github.com/user-attachments/assets/0934740f-fd73-472e-a447-93410a5d794c" />
 
 Follow the next steps to configure it.
-1. Check the `supervisor` configuration `/etc/supervisor/conf.d/50-workers.conf`, there should be a `scheduler` program as defined here in this [50-workers.conf](https://github.com/MISP/MISP/blob/2.5/build/supervisor/50-workers.conf).
+1. Check the `supervisor` configuration `/etc/supervisor/conf.d/50-workers.conf`, there should be a `scheduler` program defined.
    If the `scheduler` program exists, reload the configuration and restart `supervisor`:
    ```   
    supervisorctl reread

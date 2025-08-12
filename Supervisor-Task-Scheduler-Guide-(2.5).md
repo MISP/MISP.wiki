@@ -9,6 +9,7 @@ Follow the next steps to configure it.
    If the `scheduler` program exists, reload the configuration and restart `supervisor`:
    ```   
    supervisorctl reread
+   supervisorctl update
    supervisorctl restart misp-workers:*
    ```
 2. Add the new scheduler program to `supervisor` configuration file `/etc/supervisor/conf.d/50-workers.conf`:

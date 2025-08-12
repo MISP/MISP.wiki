@@ -14,6 +14,11 @@ Follow the next steps to configure it.
    ```
 2. Add the new scheduler program to `supervisor` configuration file `/etc/supervisor/conf.d/50-workers.conf`:
     ```
+    [group:misp-workers]
+    programs=default,email,cache,prio,update,scheduler
+
+    ...
+
     [program:scheduler]
     directory=/var/www/MISP
     command=/var/www/MISP/app/Console/cake scheduler_worker

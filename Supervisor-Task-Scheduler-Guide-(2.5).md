@@ -39,3 +39,6 @@ Follow the next steps to configure it.
 4. Check the **Diagnostics -> Workers** page and verify the error is gone in the **Scheduled Tasks** page.
     <img alt="image" src="https://github.com/user-attachments/assets/06008951-e9b0-4024-901e-963663d61059" />
 
+### Troubleshooting
+See related issues:
+* https://github.com/MISP/MISP/issues/10452

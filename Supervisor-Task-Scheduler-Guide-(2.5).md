@@ -34,6 +34,7 @@ Follow the next steps to configure it.
 3. Restart supervisor:
    ```   
    supervisorctl reread
+   supervisorctl update
    supervisorctl restart misp-workers:*
    ```
 4. Check the **Diagnostics -> Workers** page and verify the error is gone in the **Scheduled Tasks** page.

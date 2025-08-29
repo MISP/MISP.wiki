@@ -12,7 +12,7 @@ Follow the next steps to configure it.
    supervisorctl update
    supervisorctl restart misp-workers:*
    ```
-2. Add the new scheduler program to `supervisor` configuration file `/etc/supervisor/conf.d/50-workers.conf`:
+2. Add the new scheduler program to `supervisor` configuration file `/etc/supervisor/conf.d/50-workers.conf`. Make sure to not miss adding the scheduler to the misp-workers group (first 2 lines):
     ```
     [group:misp-workers]
     programs=default,email,cache,prio,update,scheduler
